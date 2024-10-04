@@ -20,12 +20,12 @@ export default function NavigationBar() {
       link: '/',
     },
     {
-      labe: 'Reference',
-      link: '/reference',
+      labe: 'Knihy',
+      link: '/knihy',
     },
     {
-      labe: 'Služby',
-      link: '/sluzby',
+      labe: 'Centrum',
+      link: '/centrum',
     },
     {
       labe: 'O nás',
@@ -39,14 +39,14 @@ export default function NavigationBar() {
 
   return (
     <nav className='fixed w-full shadow-lg bg-white !z-50'>
-      <nav className='sm:flex items-center max-h-24 py-6 px-5 justify-between sm:px-28 '>
+      <div className='sm:flex items-center h-24 py-6 px-5 justify-between sm:px-28 '>
         <div className='lg:flex justify-start lg:justify-center items-center'>
           <section className='lg:flex justify-start lg:justify-center items-center md:justify-center gap-4'>
             {/* menu */}
             <div className='items-center justify-start pr-0 min-[345px]:pr-5 min-[360px]:pr-9 min-[400px]:pr-16 min-[457px]:pr-32 min-[540px]:pr-48 sm:pr-0 flex'>
               <FiMenu onClick={() => setMenu(true)} className='text-3xl cursor-pointer lg:hidden' />
               {/* logo */}
-              <Link href={'/'} className='flex lg:hidden '>
+              {/* <Link href={'/'} className='flex lg:hidden '>
                 <Image
                   src={'/logos/NextLogo.svg'}
                   alt={'dom chec logo'}
@@ -54,10 +54,10 @@ export default function NavigationBar() {
                   height={150}
                   className=''
                 />
-              </Link>
+              </Link> */}
             </div>
 
-            <Link href={'/'} className='md:text-4xl pr-16 text-red lg:block hidden font-mainFont'>
+            {/* <Link href={'/'} className='md:text-4xl pr-16 text-red lg:block hidden font-mainFont'>
               <Image
                 src={'/logos/NextLogo.svg'}
                 alt={'dom chec logo'}
@@ -65,7 +65,7 @@ export default function NavigationBar() {
                 height={250}
                 className=' '
               />
-            </Link>
+            </Link> */}
           </section>
         </div>
 
@@ -173,7 +173,7 @@ export default function NavigationBar() {
             </section>
           </section>
         </div>
-      </nav>
+      </div>
     </nav>
   );
 }

@@ -165,14 +165,14 @@ export default function Home(this: any) {
       <section className='h-fit bg-white text-cyan py-20'>
         <Layout>
           <div className='flex justify-center items-center'>
-            <h2 className='font-serif font-medium text-7xl'>Centrum</h2>
+            <h2 className='font-serif font-medium text-6xl sm:text-7xl'>Centrum</h2>
           </div>
 
           <div className='flex flex-wrap justify-between pt-20'>
             <div>
-              <h3 className='text-4xl font-semibold'>MEZI NEBEM A ZEMÍ</h3>
+              <h3 className='text-3xl sm:text-4xl font-semibold'>MEZI NEBEM A ZEMÍ</h3>
               <div className='max-w-xl py-10'>
-                <p className='font-normal text-xl'>
+                <p className='font-normal text-lg sm:text-xl'>
                   Centrum, na Moskevské 42. Prostor MEZI NEBEM A ZEMÍ tak to nazývali lidé, kteří
                   zde trávili čas. <br />
                   <br /> Když jsme ho koupili, bylo v dezolátním stavu, ale s pomocí rodiny, hlavně
@@ -188,7 +188,7 @@ export default function Home(this: any) {
             </div>
 
             <Image
-              className='rounded-2xl'
+              className='rounded-2xl mt-10 sm:mt-0'
               width={500}
               height={300}
               src={'/centrumHome.jpg'}
@@ -201,18 +201,30 @@ export default function Home(this: any) {
       <section className='bg-cyan h-fit py-20 text-white mx-auto'>
         <Layout>
           <div className='flex justify-center items-center'>
-            <h2 className='font-serif font-medium text-7xl'>HeroHero & YouTube</h2>
+            <h2 className='font-serif font-medium text-5xl sm:text-7xl'>HeroHero & YouTube</h2>
           </div>
           <div className='h-[1.5px] mx-auto mb-10 bg-white w-full max-w-2xl'></div>
 
           <div className='max-w-4xl flex justify-center mx-auto py-20 text-2xl font-medium'>
-            <div className='space-y-8'>
-              <Link href={''} className='flex items-center gap-10'>
-                <Image src={'/YouTubeLogo.svg'} alt={'ytb logo'} height={200} width={150} />
+            <div className='space-y-8 text-lg sm:text-2xl'>
+              <Link href={''} className='flex  items-center gap-10'>
+                <Image
+                  className='w-[50px] sm:w-[150px]'
+                  src={'/YouTubeLogo.svg'}
+                  alt={'ytb logo'}
+                  height={200}
+                  width={150}
+                />
                 <p>/Helena Dostálová-Elvína vypráví pohádku, příběh</p>
               </Link>
               <Link href={''} className='flex gap-10 items-center'>
-                <Image src={'/heroheroLogo.svg'} alt={'herohero logo'} height={200} width={150} />
+                <Image
+                  className='w-[50px] sm:w-[150px]'
+                  src={'/heroheroLogo.svg'}
+                  alt={'herohero logo'}
+                  height={200}
+                  width={150}
+                />
                 <p>/Helena Dostálová-Elvína vypráví pohádku, příběh</p>
               </Link>
             </div>
