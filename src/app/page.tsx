@@ -32,8 +32,13 @@ export default function Home(this: any) {
 
   return (
     <div>
-      <main className='pt-24'>
-        <HeaderImage image={'/Home-list.svg'} header={'Nakladatelsví List'}></HeaderImage>
+      <main className='pt-20'>
+        <div className='sm:flex hidden'>
+          <HeaderImage image={'/Home-list.svg'} header={'Nakladatelsví List'}></HeaderImage>
+        </div>
+        <div className='sm:hidden flex'>
+          <HeaderImage image={'/Home-list2.png'} header={'Nakladatelsví List'}></HeaderImage>
+        </div>
 
         {/* o nakladatelstvi */}
         <section className='bg-cyan h-fit py-20'>

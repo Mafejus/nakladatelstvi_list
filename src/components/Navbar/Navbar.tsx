@@ -39,12 +39,15 @@ export default function NavigationBar() {
 
   return (
     <nav className='fixed w-full shadow-lg bg-white !z-50'>
-      <div className='sm:flex items-center h-24 py-6 px-5 justify-between sm:px-28 '>
+      <div className='sm:flex items-center py-6 px-5 justify-between sm:px-28 '>
         <div className='lg:flex justify-start lg:justify-center items-center'>
           <section className='lg:flex justify-start lg:justify-center items-center md:justify-center gap-4'>
             {/* menu */}
             <div className='items-center justify-start pr-0 min-[345px]:pr-5 min-[360px]:pr-9 min-[400px]:pr-16 min-[457px]:pr-32 min-[540px]:pr-48 sm:pr-0 flex'>
-              <FiMenu onClick={() => setMenu(true)} className='text-3xl cursor-pointer lg:hidden' />
+              <FiMenu
+                onClick={() => setMenu(true)}
+                className='text-3xl cursor-pointer lg:hidden text-black'
+              />
               {/* logo */}
               {/* <Link href={'/'} className='flex lg:hidden '>
                 <Image
@@ -55,6 +58,7 @@ export default function NavigationBar() {
                   className=''
                 />
               </Link> */}
+              <h1 className='text-cyan pl-2 text-2xl'>Nakladatelství List</h1>
             </div>
 
             {/* <Link href={'/'} className='md:text-4xl pr-16 text-red lg:block hidden font-mainFont'>
@@ -75,7 +79,7 @@ export default function NavigationBar() {
               <Link
                 className={
                   path === d.link
-                    ? 'text-rose-700 hidden lg:block text-base'
+                    ? 'text-cyan hidden lg:block text-base'
                     : 'hidden lg:block  text-gray-600 text-base hover:text-black '
                 }
                 href={d.link}>
@@ -134,7 +138,7 @@ export default function NavigationBar() {
             {navlinks.map((d, i) => (
               <Link
                 key={i}
-                className={path === d.link ? 'text-rose-700' : 'text-slate-950 font-textFontBook'}
+                className={path === d.link ? 'text-cyan' : 'text-slate-950 font-textFontBook'}
                 onClick={() => setMenu(false)}
                 href={d.link}>
                 {d.labe}
