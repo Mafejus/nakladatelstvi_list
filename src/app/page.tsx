@@ -1,14 +1,13 @@
-'use client';
-import HeaderImage from '@/components/common/HeaderImage';
-import LinkButton from '@/components/common/LinkButton';
-import Layout from '@/components/layouts/layout';
 import React from 'react';
+import Link from 'next/link';
 import Image from 'next/image';
 import { BookData } from '@/data/BookData';
-import Carousel from 'react-multi-carousel';
-import 'react-multi-carousel/lib/styles.css';
-import Link from 'next/link';
 import { NewsData } from '@/data/NewsData';
+import Layout from '@/components/layouts/layout';
+import MotionDiv from '@/components/common/MotionDiv';
+import MyCarousel from '@/components/common/MyCarousel';
+import LinkButton from '@/components/common/LinkButton';
+import HeaderImage from '@/components/common/HeaderImage';
 
 export default function Home(this: any) {
   const responsive = {
@@ -43,35 +42,39 @@ export default function Home(this: any) {
         {/* o nakladatelstvi */}
         <section className='bg-cyan h-fit py-20'>
           <Layout>
-            <div className='flex justify-start sm:justify-center items-center'>
+            <MotionDiv delay={0.2} className='w-fit mx-auto'>
               <h2 className='font-serif font-semibold sm:text-6xl text-4xl'>O nakladatelství</h2>
-            </div>
+              <div className='h-[1.5px] mx-auto mb-20 sm:mb-10 bg-white w-full'></div>
+            </MotionDiv>
 
             <div className='flex flex-wrap justify-between pt-10 sm:pt-20'>
-              <div>
+              <MotionDiv delay={0.4}>
                 <div className='max-w-xl pb-10'>
                   <p className='text-lg sm:text-xl font-normal'>
                     V dobách mého dětství mi bylo sděleno, že nemohu a nedokážu psát. Psala jsem a
                     vlastně stále píšu, když mě nehlídá počítač – zrcadlově. <br />
                     <br /> Svět příběhů jsem ale navzdory nezvládnutí češtiny milovala, a tak jsem
                     si ho ve své fantazii zavřela do sebe, aby mi úplně nezmizel. <br />
-                    <br /> Ale slova a věty se uvnitř mé hlavy neustále draly ven v podobě obrazů,
-                    které tvořily příběhy tak silné, že když jsem začala ve své hlavě pomyslně psát,
-                    bylo to tak mocné, že to vůbec nešlo zastavit. A já najednou nemohla jinak a
-                    opět začala tvořit...
+                    <br /> Ale slova a věty se uvnitř mé představivosti neustále draly ven v podobě
+                    obrazů, které tvořily příběhy tak silné, že když jsem začala ve své hlavě
+                    pomyslně psát, bylo to tak mocné, že to vůbec nešlo zastavit. A já najednou
+                    nemohla jinak a opět začala tvořit...
                   </p>
                 </div>
                 <LinkButton className='text-xl' variant='secondary' href={'/o-nas'}>
                   zjistit více
                 </LinkButton>
-              </div>
+              </MotionDiv>
 
-              <Image
-                className='rounded-2xl mt-10 sm:mt-0'
-                width={500}
-                height={300}
-                src={'/listLogoMake.jpg'}
-                alt={'logo nakladatelstvi'}></Image>
+              <MotionDiv delay={0.6}>
+                <Image
+                  className='rounded-2xl mt-10 sm:mt-0'
+                  width={500}
+                  height={300}
+                  src={'/listLogoMake.jpg'}
+                  alt={'logo nakladatelstvi'}
+                />
+              </MotionDiv>
             </div>
           </Layout>
         </section>
@@ -80,24 +83,12 @@ export default function Home(this: any) {
       {/* knihy */}
       <div className=''>
         <div className='text-cyan bg-white py-20'>
-          <div className='flex justify-center items-center'>
+          <div className='w-fit mx-auto'>
             <h2 className='font-serif font-medium text-6xl sm:text-7xl'>Knihy</h2>
+            <div className='h-[1.5px] mx-auto mb-20 sm:mb-10 bg-cyan-light w-full'></div>
           </div>
-          <div className='h-[1.5px] mx-auto mb-20 sm:mb-10 bg-cyan-light w-52'></div>
-          <Carousel
-            swipeable={true}
-            centerMode={false}
-            draggable={true}
-            showDots={false}
-            responsive={responsive}
-            autoPlay={false}
-            infinite={true}
-            autoPlaySpeed={2000}
-            keyBoardControl={false}
-            transitionDuration={1000}
-            renderButtonGroupOutside={false}
-            renderDotsOutside={false}
-            className='h-full max-w-6xl mx-auto z-10'>
+
+          <MyCarousel responsive={responsive} className='max-w-6xl mx-auto'>
             {BookData.map((book) => (
               <div
                 key={book.price}
@@ -118,17 +109,18 @@ export default function Home(this: any) {
                 </Link>
               </div>
             ))}
-          </Carousel>
+          </MyCarousel>
         </div>
       </div>
 
       {/* novinky */}
       <section className='bg-cyan h-fit py-20 text-white mx-auto'>
         <Layout>
-          <div className='flex justify-center items-center'>
+          <div className='w-fit mx-auto'>
             <h2 className='font-serif font-medium text-6xl sm:text-7xl'>Novinky</h2>
+            <div className='h-[1.5px] mx-auto mb-10 bg-white w-64'></div>
           </div>
-          <div className='h-[1.5px] mx-auto mb-10 bg-white w-64'></div>
+
           <div>
             {NewsData.map((New, i) => (
               <>
@@ -169,8 +161,9 @@ export default function Home(this: any) {
       {/* centrum */}
       <section className='h-fit bg-white text-cyan py-20'>
         <Layout>
-          <div className='flex justify-center items-center'>
+          <div className='w-fit mx-auto'>
             <h2 className='font-serif font-medium text-6xl sm:text-7xl'>Centrum</h2>
+            <div className='h-[1.5px] mx-auto mb-10 bg-cyan-light w-64'></div>
           </div>
 
           <div className='flex flex-wrap justify-between pt-20'>
@@ -212,7 +205,9 @@ export default function Home(this: any) {
 
           <div className='max-w-4xl flex justify-center mx-auto py-20 text-2xl font-medium'>
             <div className='space-y-8 text-lg sm:text-2xl'>
-              <Link href={''} className='flex  items-center gap-10'>
+              <Link
+                href={'https://www.youtube.com/@elvinavypravipohadkupribeh3946'}
+                className='flex  items-center gap-10'>
                 <Image
                   className='w-[50px] sm:w-[150px]'
                   src={'/YouTubeLogo.svg'}
@@ -222,7 +217,9 @@ export default function Home(this: any) {
                 />
                 <p>/Helena Dostálová-Elvína vypráví pohádku, příběh</p>
               </Link>
-              <Link href={''} className='flex gap-10 items-center'>
+              <Link
+                href={'https://herohero.co/hopefulppznjuogwdfnc'}
+                className='flex gap-10 items-center'>
                 <Image
                   className='w-[50px] sm:w-[150px]'
                   src={'/heroheroLogo.svg'}

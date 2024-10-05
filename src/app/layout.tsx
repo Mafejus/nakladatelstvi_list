@@ -3,26 +3,27 @@ import { Inter } from 'next/font/google';
 import './globals.css';
 import Script from 'next/script';
 import Navbar from '@/components/Navbar/Navbar';
+import Footer from '@/components/Footer/Footer';
 const inter = Inter({ subsets: ['latin'] });
 export const metadata: Metadata = {
-  title: 'Next Socials',
+  title: 'Nakladatelství List',
   description:
-    'Profesionální tvorba webových stránek, správa sociálních sítí a střih videí všech druhů.',
-  metadataBase: new URL('https://nextsocials.cz/'),
-  keywords: ['Webové stránky', 'Správa sociálních sítí', 'střih videí', 'Next Socials'],
+    'Vydáváme knihy pro děti a mládež. Naše knihy jsou plné dobrodružství, napětí a záhad. Věříme, že každý si u nás najde to své.',
+  metadataBase: new URL('https://nakladatelstvi-list.cz/'),
+  keywords: ['Knihy', 'Madlen', 'dobrodružství', 'fantasy', 'tajemná věž'],
   openGraph: {
-    title: 'Next Socials - Vaše digitální přítomnost posunuta na další úroveň',
+    title: 'Nakladatelství List - Vydáváme knihy pro děti a mládež',
     type: 'website',
-    url: 'https://nextsocials.cz/mainPhoto_croped.jpg',
-    siteName: 'Next Socials',
+    url: 'https://nakladatelstvi-list.cz/Home-list.svg',
+    siteName: 'Nakladatelství List',
     description:
-      'Profesionální tvorba webových stránek, správa sociálních sítí a střih videí všech druhů.',
+      'Vydáváme knihy pro děti a mládež. Naše knihy jsou plné dobrodružství, napětí a záhad. Věříme, že každý si u nás najde to své.',
     images: [
       {
-        url: 'https://nextsocials.cz/mainPhoto_croped.jpg',
+        url: 'https://nakladatelstvi-list.cz/Home-list.svg',
         width: 1200,
         height: 630,
-        alt: 'Next Socials',
+        alt: 'Nakladatelství List',
       },
     ],
   },
@@ -51,7 +52,7 @@ export default function RootLayout({
           <div className=''>
             <Navbar />
             <div className='font-semibold'>{children}</div>
-            {/* <Footer /> */}
+            <Footer />
           </div>
         </div>
       </body>
