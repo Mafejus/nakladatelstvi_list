@@ -11,7 +11,7 @@ export default function NotFound() {
         <div> 404 | Stránka nenalezena</div>
         <div className='bg-red rounded-xl'>
           <button onClick={naClick} className='text-cyan hover:underline py-1  px-3'>
-            Back
+            Zpět
           </button>
         </div>
       </div>

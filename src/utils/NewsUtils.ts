@@ -1,6 +1,6 @@
-import React from 'react';
+import { NewsType } from './types/news.types';
 
-export const NewsData = [
+export const NewsData: Array<NewsType> = [
   {
     title: 'Nová kniha Madlen',
     image: '/madlen.jpg',
@@ -23,9 +23,3 @@ export const NewsData = [
     description2: 'Až se hluboce začtete do poutavého příběhu...',
   },
 ];
-
-function NewsDataPage() {
-  return <div></div>;
-}
-
-export default NewsDataPage;

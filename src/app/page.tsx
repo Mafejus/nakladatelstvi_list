@@ -1,8 +1,8 @@
 import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { BookData } from '@/data/BookData';
-import { NewsData } from '@/data/NewsData';
+import { BookData } from '@/utils/BookUtils';
+import { NewsData } from '@/utils/NewsUtils';
 import Layout from '@/components/layouts/layout';
 import MotionDiv from '@/components/common/MotionDiv';
 import MyCarousel from '@/components/common/MyCarousel';
@@ -47,10 +47,10 @@ export default function Home(this: any) {
               <div className='h-[1.5px] mx-auto mb-20 sm:mb-10 bg-white w-full'></div>
             </MotionDiv>
 
-            <div className='flex flex-wrap justify-between pt-10 sm:pt-20'>
+            <div className='flex flex-wrap justify-between sm:pt-20'>
               <MotionDiv delay={0.4}>
-                <div className='max-w-xl pb-10'>
-                  <p className='text-lg sm:text-xl font-normal'>
+                <div className='max-w-lg   pb-10'>
+                  <p className='text-base sm:text-xl font-normal'>
                     V dobách mého dětství mi bylo sděleno, že nemohu a nedokážu psát. Psala jsem a
                     vlastně stále píšu, když mě nehlídá počítač – zrcadlově. <br />
                     <br /> Svět příběhů jsem ale navzdory nezvládnutí češtiny milovala, a tak jsem
@@ -61,7 +61,7 @@ export default function Home(this: any) {
                     nemohla jinak a opět začala tvořit...
                   </p>
                 </div>
-                <LinkButton className='text-xl' variant='secondary' href={'/o-nas'}>
+                <LinkButton className='sm:text-xl text-base' variant='secondary' href={'/o-nas'}>
                   zjistit více
                 </LinkButton>
               </MotionDiv>
@@ -74,6 +74,10 @@ export default function Home(this: any) {
                   src={'/listLogoMake.jpg'}
                   alt={'logo nakladatelstvi'}
                 />
+                <p className='text-center sm:text-base text-sm mx-auto max-w-md pt-5'>
+                  "Člověk si díky knihám může ověřit v jakém příběhu se nachází a v jaký příběh
+                  věří"
+                </p>
               </MotionDiv>
             </div>
           </Layout>
@@ -84,7 +88,7 @@ export default function Home(this: any) {
       <div className=''>
         <div className='text-cyan bg-white py-20'>
           <div className='w-fit mx-auto'>
-            <h2 className='font-serif font-medium text-6xl sm:text-7xl'>Knihy</h2>
+            <h2 className='font-serif font-medium text-5xl sm:text-7xl'>Knihy</h2>
             <div className='h-[1.5px] mx-auto mb-20 sm:mb-10 bg-cyan-light w-full'></div>
           </div>
 
@@ -101,7 +105,9 @@ export default function Home(this: any) {
                       height={400}
                       src={book.image}
                       alt={book.title}></Image>
-                    <h3 className='font-serif font-semibold text-xl sm:text-2xl'>{book.title}</h3>
+                    <h3 className='font-serif pt-2 font-semibold text-xl sm:text-2xl'>
+                      {book.title}
+                    </h3>
                     <p className='font-semibold text-xl'>{book.price} Kč</p>
                     <p>{book.author}</p>
                     <p>{book.genre}</p>
@@ -117,8 +123,8 @@ export default function Home(this: any) {
       <section className='bg-cyan h-fit py-20 text-white mx-auto'>
         <Layout>
           <div className='w-fit mx-auto'>
-            <h2 className='font-serif font-medium text-6xl sm:text-7xl'>Novinky</h2>
-            <div className='h-[1.5px] mx-auto mb-10 bg-white w-64'></div>
+            <h2 className='font-serif font-medium text-5xl sm:text-7xl'>Novinky</h2>
+            <div className='h-[1.5px] mx-auto mb-10 bg-white w-48 sm:w-64'></div>
           </div>
 
           <div>
@@ -138,9 +144,9 @@ export default function Home(this: any) {
                         height={300}
                       />
                       <div className='max-w-xl'>
-                        <h4 className='text-5xl font-semibold'>{New.title}</h4>
-                        <p className='font-normal text-xl pt-3'>{New.description}</p>
-                        <p className='font-normal text-xl pt-5'>{New.description2}</p>
+                        <h4 className='sm:text-5xl text-3xl font-semibold'>{New.title}</h4>
+                        <p className='font-normal sm:text-xl text-base pt-3'>{New.description}</p>
+                        <p className='font-normal sm:text-xl text-base pt-5'>{New.description2}</p>
                       </div>
                     </div>
                     <div className='h-[1px] bg-white w-full'></div>
@@ -151,7 +157,7 @@ export default function Home(this: any) {
           </div>
 
           <div className='flex justify-center pt-10'>
-            <LinkButton className='p-20 text-xl' variant='secondary' href={'/novinky'}>
+            <LinkButton className='p-20 sm:text-xl text-base' variant='secondary' href={'/novinky'}>
               Zobrazit více
             </LinkButton>
           </div>
@@ -162,15 +168,15 @@ export default function Home(this: any) {
       <section className='h-fit bg-white text-cyan py-20'>
         <Layout>
           <div className='w-fit mx-auto'>
-            <h2 className='font-serif font-medium text-6xl sm:text-7xl'>Centrum</h2>
-            <div className='h-[1.5px] mx-auto mb-10 bg-cyan-light w-64'></div>
+            <h2 className='font-serif font-medium text-5xl sm:text-7xl'>Centrum</h2>
+            <div className='h-[1.5px] mx-auto mb-10 bg-cyan-light sm:w-64'></div>
           </div>
 
-          <div className='flex flex-wrap justify-between pt-20'>
+          <div className='flex flex-wrap justify-between pt-10 sm:pt-20'>
             <div>
-              <h3 className='text-3xl sm:text-4xl font-semibold'>MEZI NEBEM A ZEMÍ</h3>
+              <h3 className='text-2xl sm:text-4xl font-semibold'>MEZI NEBEM A ZEMÍ</h3>
               <div className='max-w-xl py-10'>
-                <p className='font-normal text-lg sm:text-xl'>
+                <p className='font-normal text-base sm:text-xl'>
                   Centrum, na Moskevské 42. Prostor MEZI NEBEM A ZEMÍ tak to nazývali lidé, kteří
                   zde trávili čas. <br />
                   <br /> Když jsme ho koupili, bylo v dezolátním stavu, ale s pomocí rodiny, hlavně
@@ -180,7 +186,7 @@ export default function Home(this: any) {
                   centrum, kde lidé přicházejí a odcházejí s novou inspirací, jako hvězdy.
                 </p>
               </div>
-              <LinkButton className='text-xl' href={'/centrum'}>
+              <LinkButton className='text-base sm:text-xl' href={'/centrum'}>
                 zjistit více
               </LinkButton>
             </div>
@@ -198,10 +204,12 @@ export default function Home(this: any) {
       {/* YTB a herohero */}
       <section className='bg-cyan h-fit py-20 text-white mx-auto'>
         <Layout>
-          <div className='flex justify-center items-center'>
-            <h2 className='font-serif font-medium text-5xl sm:text-7xl'>HeroHero & YouTube</h2>
+          <div className='mx-auto'>
+            <h2 className='font-serif text-center font-medium text-3xl sm:text-7xl'>
+              HeroHero & YouTube
+            </h2>
+            <div className='h-[1.5px] mx-auto mb-10 bg-white w-full max-w-2xl'></div>
           </div>
-          <div className='h-[1.5px] mx-auto mb-10 bg-white w-full max-w-2xl'></div>
 
           <div className='max-w-4xl flex justify-center mx-auto py-20 text-2xl font-medium'>
             <div className='space-y-8 text-lg sm:text-2xl'>

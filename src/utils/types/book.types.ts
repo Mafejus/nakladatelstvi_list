@@ -1,0 +1,16 @@
+export interface BookType {
+  id: string;
+  title: string;
+  author: string;
+  image: string;
+  price: number;
+  genre: string;
+  link: string;
+  buyLink: string;
+  description: string;
+  longDescription: string;
+  excerpt: string;
+  authorDescription: string;
+  custody: string;
+  type: string;
+}
