@@ -68,7 +68,7 @@ export default function MainBook({ book }: { book: BookType }) {
               </p>
             </div>
             <p className='font-medium sm:text-lg text-sm pt-5'>{book.description}</p>
-            <Link className='flex items-start pt-5' href={''}>
+            <Link className='flex items-start pt-5' href={'#more-info'}>
               <p className='font-semibold text-base pr-2 text-cyan hover:text-lg duration-300 '>
                 Číst dále
               </p>

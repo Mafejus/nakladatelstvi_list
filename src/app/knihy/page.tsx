@@ -2,6 +2,7 @@ import React from 'react';
 import { BookData } from '@/utils/BookUtils';
 import Layout from '@/components/layouts/layout';
 import ShortBook from '@/components/common/ShortBook';
+import MotionDiv from '@/components/common/MotionDiv';
 
 function knihy() {
   return (
@@ -9,7 +10,7 @@ function knihy() {
       <Layout>
         <main className='max-w-5xl mx-auto'>
           <h1 className='sm:text-6xl text-5xl font-normal text-black'>Knihy</h1>
-          <div className='max-w-6xl mx-auto'>
+          <MotionDiv className='max-w-6xl mx-auto'>
             {/* books */}
             {BookData.map((book) => (
               <div>
@@ -17,7 +18,7 @@ function knihy() {
                 <ShortBook key={book.price} book={book} />
               </div>
             ))}
-          </div>
+          </MotionDiv>
         </main>
       </Layout>
     </div>

@@ -65,7 +65,7 @@ function BookPage() {
           <MotionDiv className='h-1 w-full rounded-xl mt-20 mb-5 bg-slate-50'></MotionDiv>
 
           {/* more info of book */}
-          <section className='text-black'>
+          <section id='more-info' className='text-black'>
             <h2 className='sm:text-4xl text-3xl font-medium text-cyan'>Více o knize</h2>
 
             <div className='flex space-x-2 text-sm items-center mt-7'>

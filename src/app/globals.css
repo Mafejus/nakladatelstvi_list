@@ -10,6 +10,10 @@ body {
   .text-balance {
     text-wrap: balance;
   }
+
+  * {
+    @apply !scroll-smooth;
+  }
 }
 
 @layer base {
