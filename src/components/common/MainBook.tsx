@@ -106,10 +106,12 @@ export default function MainBook({ book }: { book: BookType }) {
               </p>
             </Link>{' '}
             {showEmailInfo && (
-              <p className='sm:text-sm text-xs text-gray-600 mt-2'>
-                Knihu si můžete objednat přímo u spisovatelky. A ta vám knihu například podepíše
-                nebo k ní přidá malý dárek.
-              </p>
+              <MotionDiv>
+                <p className='sm:text-sm text-xs text-gray-600 mt-2'>
+                  Knihu si můžete objednat přímo u spisovatelky. A ta vám knihu například podepíše
+                  nebo k ní přidá malý dárek.
+                </p>
+              </MotionDiv>
             )}
             {/* E-shop Order */}
             <div className='flex justify-between items-center mt-4'>
@@ -129,9 +131,12 @@ export default function MainBook({ book }: { book: BookType }) {
               </p>
             </Link>
             {showShopInfo && (
-              <p className='sm:text-sm text-xs text-gray-600 mt-2'>
-                Knihu si můžete objednat v knihkupectví online nebo si ji koupit v kamenné prodejně.
-              </p>
+              <MotionDiv>
+                <p className='sm:text-sm text-xs text-gray-600 mt-2'>
+                  Knihu si můžete objednat v knihkupectví online nebo si ji koupit v kamenné
+                  prodejně.
+                </p>
+              </MotionDiv>
             )}
           </div>
         </section>
