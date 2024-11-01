@@ -126,7 +126,6 @@ export default function Home(this: any) {
             <h2 className='font-serif font-medium text-5xl sm:text-7xl'>Novinky</h2>
             <div className='h-[1.5px] mx-auto mb-10 bg-white w-48 sm:w-64'></div>
           </div>
-
           <div>
             {NewsData.map((New, i) => (
               <>

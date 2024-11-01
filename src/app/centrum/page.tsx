@@ -5,11 +5,6 @@ import Info1 from '@/components/common/centrum/Info1';
 import Info2 from '@/components/common/centrum/Info2';
 import Info3 from '@/components/common/centrum/Info3';
 
-const info = [
-  { title: 'Centrum', image: '/images/centrum.jpg', text: 'Centrum' },
-  { title: 'Centrum', image: '/images/centrum.jpg', text: 'Centrum' },
-];
-
 export default function Centrum() {
   return (
     <div className='bg-white-dark pt-24'>
