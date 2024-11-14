@@ -39,7 +39,7 @@ export default function NavigationBar() {
 
   return (
     <nav className='fixed w-full shadow-lg bg-white !z-50'>
-      <div className='sm:flex items-center py-6 px-5 justify-between sm:px-28 '>
+      <div className='sm:flex items-center px-5 justify-between sm:px-28 '>
         <div className='lg:flex justify-start lg:justify-center items-center'>
           <section className='lg:flex justify-start lg:justify-center items-center md:justify-center gap-4'>
             {/* menu */}
@@ -49,27 +49,27 @@ export default function NavigationBar() {
                 className='text-3xl cursor-pointer lg:hidden text-black'
               />
               {/* logo */}
-              {/* <Link href={'/'} className='flex lg:hidden '>
+              <Link href={'/'} className='flex lg:hidden '>
                 <Image
-                  src={'/logos/NextLogo.svg'}
+                  src={'/logo.svg'}
                   alt={'dom chec logo'}
-                  width={270}
+                  width={200}
                   height={150}
-                  className=''
+                  className='py-2 mix-blend-multiply'
                 />
-              </Link> */}
-              <h1 className='text-cyan pl-2 text-2xl'>Nakladatelství List</h1>
+              </Link>
+              {/* <h1 className='text-cyan pl-2 text-2xl'>Nakladatelství List</h1> */}
             </div>
 
-            {/* <Link href={'/'} className='md:text-4xl pr-16 text-red lg:block hidden font-mainFont'>
+            <Link href={'/'} className='md:text-4xl pr-16 text-red lg:block hidden font-mainFont'>
               <Image
-                src={'/logos/NextLogo.svg'}
+                src={'/logo.svg'}
                 alt={'dom chec logo'}
-                width={320}
+                width={230}
                 height={250}
-                className=' '
+                className='py-2 mix-blend-multiply '
               />
-            </Link> */}
+            </Link>
           </section>
         </div>
 

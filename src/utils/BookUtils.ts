@@ -7,8 +7,9 @@ export const BookData: Array<BookType> = [
     title: 'Tajemná věž a kouzlo v ní',
     author: 'Helena Dostálová',
     image: '/tajemnaVez.jpg',
+    video: '/tajemnaVezVid.mp4',
     price: 259,
-    genre: 'Fantasy',
+    genre: 'Fantasy pohádka pro vetší děti',
     link: '/knihy/tajemna-vez-a-kouzlo-v-ni',
     buyLink: 'https://www.knihydobrovsky.cz/kniha/tajemna-vez-a-kouzlo-v-ni-elvina-122745375',
     description:
@@ -27,8 +28,9 @@ export const BookData: Array<BookType> = [
     title: 'Madlen',
     author: 'Helena Dostálová',
     image: '/madlen.jpg',
+    video: '/madlenVid.mp4',
     price: 267,
-    genre: 'Fantasy',
+    genre: 'Skutečnost podle Heleny Dostálové',
     link: '/knihy/madlen',
     buyLink: 'https://www.knihydobrovsky.cz/kniha/madlen-368769819',
     description:
@@ -37,7 +39,7 @@ export const BookData: Array<BookType> = [
       'Madlen tušila, že to, co se děje, bude její součástí. Ze stránek, které před chvílí četla uprostřed knihy, jí bylo sděleno, že se nějakým způsobem propojí nebo vtělí do té velké krásky ležící na podlaze chrámu.\n    Světelné vidění, které s ní před chvílí prožila, bylo hluboce působivé a obsahovalo vzkaz: Svět žen se promísí do mne. Madlen zprávu sdělenou uprostřed knihy neuměla rozluštit, ale v tento moment s ní souzněla. A v dalších záhadně živých větách plných fantazie pozorovala, jak se skrze nevídanou schopnost těla začala ta velká bytost zjevovat vně lázní. Proměna drobné dívky z bílého domu ve starověkou bohyni byla kouzelná. Ta neustále se zvětšující kráska z prostoru okolo sebe sbírala nitky energie a splétala z nich sama sebe. Obě ženy do sebe zapadaly jako drahokamy na náhrdelníku a společně vytvářely dokonalý šperk. Zářily a Madlen zatoužila se také tak uvidět. Společně s nimi se skrze ten podivuhodný pohled do knihy stát v tom tajemném místě velkou a Magicky Krásnou. A její přání se vyplnilo. Madlen se skrze čtení řádků ocitla v knize a v příběhu. Díky svému pohledu se stala součástí velké dívky v lázních, která se v odlesku stěn letmo zahlédla. Ta velká bytost byla nádherná a na základě něčeho magického a nevysvětlitelného se dokázala stvořit v pětimetrovou bohyni.\n    Velikost té ženy začala působit v ohromných prostorách lázní zcela přirozeně. Bylo to tím, že tato stavba byla postavena přímo pro ni. Velká dívka tam patřila stejně jako všechno, co se dál do ní nořilo. Poznávala souzvukem propojovaných pocitů, koho je moudrost, koho strach a s jakými zkušenostmi se z obou žen v sobě setká.',
     authorDescription:
       'Píšu doma, byl to můj sen psát a starat se o domov. Jak to, ale bývá v mládí jsem procestovala půl světa. Žila po hotelích a pronájmech. Svět i bývalá práce(super vize a vizáž) byla veškerá má náplň a opravdu jsem vedla skvělý život.\n Na můj vkus, ale postrádal jakési kořeny. Toužila jsem někde zakotvit a stalo se. V domě s kachlovými kamny spřádám své příběhy a píšu mezi svíčkovou a pečením buchet. Pohádka-Ponorka v kuchyni a všechny šuplíkové pohádky na herohero jsou o mě.\n Co více tedy psát? Poslechněte si je a čtěte knihy, které jsem napsala. Tam se dozvíte vše, jak se setkávám v příbězích s bytostmi z prvního života, kniha -Madlen? Jak procházím přes Tajemnou věž do vesmíru, kniha -Tajemná věž a kouzlo z ní. Jak se dokážu setkat na konci vesmíru s Proměnou. Spřátelit se se strakou Zlobyndou a vílou Vůňenkou kniha -Dech stromu.\n A poznat svět v horách, kde bydlí Velcí lidé z připravované knihy. A mnoho dalšího, co nás společně čeká najdete v nakladatelství List.',
-    custody: 'vázaná',
+    custody: 'měkká',
     type: 'kniha',
     longDescription:
       'Knihou a všemi událostmi nás provede hlavní hrdinka Madlen, která se díky pomocí praprarodičů a jednoho velmi záhadného muže do tohoto světa i do kůže těch to lidí dostane. Vnoří se do něj přes starověké lázně, kde žijí Velcí lidé a ona zjistí, že v prvním životě na planetě Zemi byla první dívkou? Lidský život zde trval i tisíc let? Proto je jasné, že civilizace na planetě byla vždy! Jen v různých obměnách, které nám připomínají starověké památky.\n Madlen pochopí, že Země s námi lidmi při svém stvoření uzavřela slib a my se od něj v tu to dobu odchýlili. Dokážeme se vrátit do společného slibu? To se čtenář dozví už v pokračování Madlen, které se dopisuje. A které je o tom, jak jsme si tvořili těla? O velmi přirozené věci a to je, že umíme komunikovat srdcem ve všech ohledech. Pokračování, které navazuje na Madlen je však již tak rozsáhlé a má mnoho stran, že ze srdce doufám, že už vyjde na jaře 2025.\n Těšte se je to úchvatné čtení, které už není tak nahuštěné informacemi jako Madlen. Zde si už hraji a vytvářím svět Velkých lidí, jaký doopravdy je se všemi detaily jejich života.',
@@ -47,8 +49,9 @@ export const BookData: Array<BookType> = [
     title: 'Dech stromu',
     author: 'Helena Dostálová',
     image: '/tajemnaVez.jpg',
+    video: '/dechStromuVid.mp4',
     price: 200,
-    genre: 'Fantasy',
+    genre: 'Pohádka pro malé děti',
     link: '/knihy/dech-stromu',
     buyLink: 'https://www.knihydobrovsky.cz/kniha/tajemna-vez-a-kouzlo-v-ni-elvina-122745375',
     description:

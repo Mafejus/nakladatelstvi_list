@@ -8,6 +8,8 @@ import MainBook from '@/components/common/MainBook';
 import { LuDot } from 'react-icons/lu';
 import { FaArrowLeft } from 'react-icons/fa';
 import MotionDiv from '@/components/common/MotionDiv';
+import Video from 'next-video';
+import myVideo from '../../../../videos/madlenVid.mp4';
 
 function BookPage() {
   // get book id
@@ -94,11 +96,11 @@ function BookPage() {
               </button>
             </div>
 
-            <div className='mt-6 max-w-2xl font-medium text-lg'>
+            <div className='mt-6 max-w-7xl font-medium text-lg'>
               {activeSection === 'description' && (
                 <MotionDiv initialX={-100} initialY={0} duration={0.5}>
                   <h3 className='sm:text-3xl text-2xl font-bold pb-5'>Popis knihy</h3>
-                  <p className='sm:text-base text-sm'>
+                  <p className='sm:text-base max-w-3xl text-sm'>
                     {Book.longDescription.split('\n').map((line, index) => (
                       <React.Fragment key={index}>
                         {line}
@@ -110,24 +112,37 @@ function BookPage() {
                 </MotionDiv>
               )}
               {activeSection === 'excerpt' && (
-                <MotionDiv initialX={-100} initialY={0} duration={0.5}>
-                  <h3 className='sm:text-3xl text-2xl font-bold pb-5'>Úryvek</h3>
-                  <p className='sm:text-base text-sm'>
-                    {Book.excerpt.split('\n').map((line, index) => (
-                      <React.Fragment key={index}>
-                        {line}
-                        <br />
-                        <br />
-                      </React.Fragment>
-                    ))}
-                  </p>
+                <MotionDiv
+                  className='flex flex-wrap gap-x-16 justify-center sm:justify-between'
+                  initialX={-100}
+                  initialY={0}
+                  duration={0.5}>
+                  <div>
+                    <h3 className='sm:text-3xl text-2xl font-bold pb-5'>Úryvek</h3>
+                    <p className='sm:text-base max-w-lg text-sm'>
+                      {Book.excerpt.split('\n').map((line, index) => (
+                        <React.Fragment key={index}>
+                          {line}
+                          <br />
+                          <br />
+                        </React.Fragment>
+                      ))}
+                    </p>
+                  </div>
+                  <video
+                    height={200}
+                    width={600}
+                    className='sm:w-[600px] w-[350px] max-h-96 max-w-2xl'
+                    src={Book.video}
+                    controls
+                  />
                 </MotionDiv>
               )}
               {activeSection === 'author' && (
                 <MotionDiv initialX={-100} initialY={0} duration={0.5}>
                   <h3 className='sm:text-3xl text-2xl font-bold pb-5'>O Autorovi</h3>
                   <h4 className='sm:text-xl text-lg font-semibold pb-2'>{Book.author}</h4>
-                  <p className='sm:text-base text-sm'>
+                  <p className='sm:text-base max-w-3xl text-sm'>
                     {Book.authorDescription.split('\n').map((line, index) => (
                       <React.Fragment key={index}>
                         {line}

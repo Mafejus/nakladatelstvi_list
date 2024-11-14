@@ -3,6 +3,7 @@ export interface BookType {
   title: string;
   author: string;
   image: string;
+  video: string;
   price: number;
   genre: string;
   link: string;
