@@ -28,8 +28,8 @@ export default function NavigationBar() {
       link: '/centrum',
     },
     {
-      labe: 'O nás',
-      link: '/o-nas',
+      labe: 'Novinky',
+      link: '/novinky',
     },
     {
       labe: 'Kontakt',
