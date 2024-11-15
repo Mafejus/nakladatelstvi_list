@@ -99,7 +99,7 @@ function Form() {
           <textarea
             id='textarea'
             name='message'
-            className='bg-grey2 hover:bg-grey3 h-60 rounded-xl text-sm block w-full p-2.5'
+            className='bg-grey2 text-black hover:bg-grey3 h-60 rounded-xl text-sm block w-full p-2.5'
             placeholder='Dobrý den mám zájem o...'
             readOnly={message.type === 'sending'}
             required
@@ -115,7 +115,7 @@ function Form() {
         </div>
         {message && (
           <div
-            className={`mt-4 text-center text-sm ${
+            className={`mt-4 text-black text-center text-sm ${
               message.type === 'success' ? 'text-green' : 'text-red'
             }`}>
             {message.message}

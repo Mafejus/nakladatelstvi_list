@@ -32,7 +32,7 @@ export default function ShortBook({ book }: { book: BookType }) {
                 Žánr: <span className='font-semibold'>{book.genre}</span>
               </p>
             </div>
-            <p className='font-medium sm:text-lg text-base pt-5 sm:pb-0 pb-5'>{book.description}</p>
+            <p className='font-medium sm:text-lg text-base pt-5 sm:pb-2 pb-5'>{book.description}</p>
           </div>
           <div className=' bg-gray-300 flex justify-between items-center rounded-2xl p-3'>
             <p className='sm:text-base text-sm'>Cena</p>
