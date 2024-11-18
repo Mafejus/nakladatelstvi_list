@@ -34,11 +34,11 @@ function Kontakt() {
               V případě jákékoliv otázky nebo potřeby, nás neváhejte kontaktovat.
             </p>
             <p className='pt-20 text-cyan font-semibold'>E-mail:</p>
-            <p className='pt-2 text-base'>dostalova72@email.cz</p>
+            <p className='pt-2 text-base'>dostalova72@seznam.cz</p>
             <p className='pt-10 text-cyan font-semibold'>Telefon:</p>
-            <p className='pt-2 text-base'>+420 777 777 777</p>
+            <p className='pt-2 text-base'>+420 777 666 091</p>
             <p className='pt-10 text-cyan font-semibold'>Adresa centra:</p>
-            <p className='pt-2 text-base'>Moskevská 42</p>
+            <p className='pt-2 text-base'>Moskevská 42, Praha 10, Vršovické náměstí</p>
             <div className='flex gap-2 pt-10'>
               <Link
                 href={'https://www.youtube.com/@elvinavypravipohadkupribeh3946'}
