@@ -21,7 +21,7 @@ export const BookData: Array<BookType> = [
     custody: 'vázaná',
     type: 'kniha',
     longDescription:
-      'A tak na pomyslném konci vesmíru mohou děti potkat ženu Proměnu, která mění vše. Třeba dva obrovské Poutníky protikladné bytosti, které cestují rychleji než světlo. V této knize se potkáte i s rodiči dětí a navštívíte na planetě Zemi město Polička a věž Bohuslava Martinů.',
+      'Na pomyslném konci vesmíru mohou děti potkat ženu Proměnu, která mění vše. Třeba dva obrovské Poutníky protikladné bytosti, které cestují rychleji než světlo. V této knize se potkáte i s rodiči dětí a navštívíte na planetě Zemi město Polička a věž Bohuslava Martinů.',
   },
   {
     id: 'madlen',
@@ -34,7 +34,7 @@ export const BookData: Array<BookType> = [
     link: '/knihy/madlen',
     buyLink: 'https://www.knihydobrovsky.cz/kniha/madlen-368769819',
     description:
-      'Madlen – kniha, která je pro dospělé o prvním životě na planetě Zemi. O tom, jací lidé zde žili? Jak vypadali a jak tvořili, svět společně se Zemí a sebe? Ano je to tak, tvořili svoji skutečnost a své okolí. Knihou a všemi událostmi nás provede hlavní hrdinka Madlen, která se díky pomoci praprarodičů a jednoho velmi záhadného muže do tohoto světa těch to velkých lidí dostane.',
+      'Madlen – kniha, která je pro dospělé o prvním životě na planetě Zemi. O tom, jací lidé zde žili? Jak vypadali, a jak tvořili svět, společně se Zemí? Ano je to tak, tvořili svoji skutečnost a své okolí ve vzájemném souladu. Knihou a všemi událostmi nás provede hlavní hrdinka Madlen, která se díky pomoci praprarodičů a jednoho velmi záhadného muže do tohoto světa, těchto velkých lidí dostane.',
     excerpt:
       'Madlen tušila, že to, co se děje, bude její součástí. Ze stránek, které před chvílí četla uprostřed knihy, jí bylo sděleno, že se nějakým způsobem propojí nebo vtělí do té velké krásky ležící na podlaze chrámu.\n    Světelné vidění, které s ní před chvílí prožila, bylo hluboce působivé a obsahovalo vzkaz: Svět žen se promísí do mne. Madlen zprávu sdělenou uprostřed knihy neuměla rozluštit, ale v tento moment s ní souzněla. A v dalších záhadně živých větách plných fantazie pozorovala, jak se skrze nevídanou schopnost těla začala ta velká bytost zjevovat vně lázní. Proměna drobné dívky z bílého domu ve starověkou bohyni byla kouzelná. Ta neustále se zvětšující kráska z prostoru okolo sebe sbírala nitky energie a splétala z nich sama sebe. Obě ženy do sebe zapadaly jako drahokamy na náhrdelníku a společně vytvářely dokonalý šperk. Zářily a Madlen zatoužila se také tak uvidět. Společně s nimi se skrze ten podivuhodný pohled do knihy stát v tom tajemném místě velkou a Magicky Krásnou. A její přání se vyplnilo. Madlen se skrze čtení řádků ocitla v knize a v příběhu. Díky svému pohledu se stala součástí velké dívky v lázních, která se v odlesku stěn letmo zahlédla. Ta velká bytost byla nádherná a na základě něčeho magického a nevysvětlitelného se dokázala stvořit v pětimetrovou bohyni.\n    Velikost té ženy začala působit v ohromných prostorách lázní zcela přirozeně. Bylo to tím, že tato stavba byla postavena přímo pro ni. Velká dívka tam patřila stejně jako všechno, co se dál do ní nořilo. Poznávala souzvukem propojovaných pocitů, koho je moudrost, koho strach a s jakými zkušenostmi se z obou žen v sobě setká.',
     authorDescription:
@@ -42,7 +42,7 @@ export const BookData: Array<BookType> = [
     custody: 'měkká',
     type: 'kniha',
     longDescription:
-      'Vnoří se do něj přes starověké lázně, kde žijí Velcí lidé a ona zjistí, že v prvním životě na planetě Zemi byla první dívkou? Lidský život zde trval i tisíc let? Proto je jasné, že civilizace na planetě byla vždy! Jen v různých obměnách, které nám připomínají starověké památky.\n Madlen pochopí, že Země s námi lidmi při svém stvoření uzavřela slib a my se od něj v tu to dobu odchýlili. Dokážeme se vrátit do společného slibu? To se čtenář dozví už v pokračování Madlen, které se dopisuje. A které je o tom, jak jsme si tvořili těla? O velmi přirozené věci a to je, že umíme komunikovat srdcem ve všech ohledech. Pokračování, které navazuje na Madlen je však již tak rozsáhlé a má mnoho stran, že ze srdce doufám, že už vyjde na jaře 2025.\n Těšte se je to úchvatné čtení, které už není tak nahuštěné informacemi jako Madlen. Zde si už hraji a vytvářím svět Velkých lidí, jaký doopravdy je… se všemi detaily jejich života.',
+      'Vnoří se do něj přes starověké lázně, kde žijí Velcí lidé a ona zjistí, že v prvním životě na planetě Zemi byla první dívkou? Lidský život zde trval i tisíc let? Proto je jasné, že civilizace na planetě byla vždy! Jen v různých obměnách, které nám připomínají starověké památky.\n Madlen pochopí, že Země s námi lidmi při svém stvoření uzavřela slib, a my se od něj v tu to dobu odchýlili. Dokážeme se vrátit do společného slibu? To se čtenář dozví už v pokračování Madlen, které se dopisuje. A které je o tom, jak jsme si tvořili těla? O velmi přirozené věci a to je, že umíme komunikovat srdcem ve všech ohledech. Pokračování, které navazuje na Madlen je však již tak rozsáhlé a má mnoho stran, že ze srdce doufám, že už vyjde na jaře 2025.\n Těšte se je to úchvatné čtení, které už není tak nahuštěné informacemi jako Madlen. Zde si už hraji a vytvářím svět Velkých lidí, jaký doopravdy je… se všemi detaily jejich života.',
   },
   {
     id: 'dech-stromu',
@@ -63,6 +63,6 @@ export const BookData: Array<BookType> = [
     custody: 'měkká',
     type: 'kniha',
     longDescription:
-      'Pobaví se i kluci třeba, když helikoptéra přistává na střeše Sovových mlýnů, nebo děti společně letí do Krkonoš na křídlech, které má Dech stromu. Je to bytost, která hlídá to nejdůležitější na světě. V poznání, co to je, jim pomůže straka Zlobinda, víla Vůňenka a její kamarád Alív. Jméno kamaráda Vůněnky si otočte\n V příběhu je mnoho dějů, ale i pocitů, které zažívají děti v běžném životě. Přátelství a v něm pevné spojení, které pomůže v těch nejtěžších chvílí. Strach ze tmy, ze zla, které je obrovské, když se podporuje. Vše, ale dobře skončí a pak následuje další kniha, už pro větší děti.',
+      'Pobaví se i kluci. Třeba když helikoptéra přistává na střeše Sovových mlýnů, nebo děti společně letí do Krkonoš na křídlech, které má Dech stromu. Je to bytost, která hlídá to nejdůležitější na světě. V poznání o čem celý příběh je, jim pomůže straka Zlobinda, víla Vůňenka a její kamarád Alív. Jméno kamaráda Vůněnky si otočte?\n V příběhu je mnoho dějů, ale i pocitů, které zažívají děti v běžném životě. Přátelství a v něm pevné spojení, které pomůže v těch nejtěžších chvílí. Strach ze tmy, ze zla, které je obrovské, když se podporuje. Vše, ale dobře skončí a pak následuje další kniha, už pro větší děti. Tajemná věž a kouzlo v ní, je pokračování knihy Dech Stromu.',
   },
 ];
