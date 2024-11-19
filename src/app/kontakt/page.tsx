@@ -7,7 +7,7 @@ import Form from '@/components/common/Form';
 
 function Kontakt() {
   return (
-    <div className='bg-white-dark pb-20'>
+    <div className='bg-white-dark text-black pb-20'>
       <div
         className='bg-cover bg-center h-[300px] sm:h-[450px]  w-full xl:w-full md:w-full '
         style={{ backgroundImage: `url("/kontakt.jpg")` }}>
@@ -79,6 +79,7 @@ function Kontakt() {
           height='450'
           loading='lazy'></iframe>
       </div>
+      <p className='text-center pt-10 text-sm'>Ilustrátorka loga Jana Fuková</p>
     </div>
   );
 }
