@@ -6,6 +6,7 @@ export const BookData: Array<BookType> = [
     id: 'tajemna-vez-a-kouzlo-v-ni',
     title: 'Tajemná věž a kouzlo v ní',
     author: 'Helena Dostálová',
+    illustrator: 'Veronika Jílková',
     image: '/tajemnaVez.jpg',
     video: '/tajemnaVezVid.mp4',
     price: 259,
@@ -27,6 +28,7 @@ export const BookData: Array<BookType> = [
     id: 'madlen',
     title: 'Madlen',
     author: 'Helena Dostálová',
+    illustrator: 'Jana Fuková',
     image: '/madlen.jpg',
     video: '/madlenVid.mp4',
     price: 267,
@@ -34,7 +36,7 @@ export const BookData: Array<BookType> = [
     link: '/knihy/madlen',
     buyLink: 'https://www.knihydobrovsky.cz/kniha/madlen-368769819',
     description:
-      'Madlen – kniha, která je pro dospělé o prvním životě na planetě Zemi. O tom, jací lidé zde žili? Jak vypadali, a jak tvořili svět, společně se Zemí? Ano je to tak, tvořili svoji skutečnost a své okolí ve vzájemném souladu. Knihou a všemi událostmi nás provede hlavní hrdinka Madlen, která se díky pomoci praprarodičů a jednoho velmi záhadného muže do tohoto světa, těchto velkých lidí dostane.',
+      'Madlen – kniha, která je pro dospělé o prvním životě na planetě Zemi. O tom, jací lidé zde žili? Jak vypadali, a jak tvořili svět, společně se Zemí. Ano je to tak, tvořili svoji skutečnost a své okolí ve vzájemném souladu. Knihou a všemi událostmi nás provede hlavní hrdinka Madlen, která se díky pomoci praprarodičů a jednoho velmi záhadného muže do tohoto světa, těchto velkých lidí dostane.',
     excerpt:
       'Madlen tušila, že to, co se děje, bude její součástí. Ze stránek, které před chvílí četla uprostřed knihy, jí bylo sděleno, že se nějakým způsobem propojí nebo vtělí do té velké krásky ležící na podlaze chrámu.\n    Světelné vidění, které s ní před chvílí prožila, bylo hluboce působivé a obsahovalo vzkaz: Svět žen se promísí do mne. Madlen zprávu sdělenou uprostřed knihy neuměla rozluštit, ale v tento moment s ní souzněla. A v dalších záhadně živých větách plných fantazie pozorovala, jak se skrze nevídanou schopnost těla začala ta velká bytost zjevovat vně lázní. Proměna drobné dívky z bílého domu ve starověkou bohyni byla kouzelná. Ta neustále se zvětšující kráska z prostoru okolo sebe sbírala nitky energie a splétala z nich sama sebe. Obě ženy do sebe zapadaly jako drahokamy na náhrdelníku a společně vytvářely dokonalý šperk. Zářily a Madlen zatoužila se také tak uvidět. Společně s nimi se skrze ten podivuhodný pohled do knihy stát v tom tajemném místě velkou a Magicky Krásnou. A její přání se vyplnilo. Madlen se skrze čtení řádků ocitla v knize a v příběhu. Díky svému pohledu se stala součástí velké dívky v lázních, která se v odlesku stěn letmo zahlédla. Ta velká bytost byla nádherná a na základě něčeho magického a nevysvětlitelného se dokázala stvořit v pětimetrovou bohyni.\n    Velikost té ženy začala působit v ohromných prostorách lázní zcela přirozeně. Bylo to tím, že tato stavba byla postavena přímo pro ni. Velká dívka tam patřila stejně jako všechno, co se dál do ní nořilo. Poznávala souzvukem propojovaných pocitů, koho je moudrost, koho strach a s jakými zkušenostmi se z obou žen v sobě setká.',
     authorDescription:
@@ -48,6 +50,7 @@ export const BookData: Array<BookType> = [
     id: 'dech-stromu',
     title: 'Dech stromu',
     author: 'Helena Dostálová',
+    illustrator: 'Veronika Jílková',
     image: '/dechStromu.jpg',
     video: '/dechStromuVid.mp4',
     price: 150,

@@ -2,6 +2,7 @@ export interface BookType {
   id: string;
   title: string;
   author: string;
+  illustrator: string;
   image: string;
   video: string;
   price: number;

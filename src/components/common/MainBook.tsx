@@ -54,18 +54,40 @@ export default function MainBook({ book }: { book: BookType }) {
                 height={300}
               />
             </MotionDiv>
-            <div className='grid sm:flex grid-cols-5 sm:text-base text-sm items-center px-3 sm:px-0 justify-center font-normal pt-5'>
-              <p>
-                Vazba: <span className='font-semibold'>{book.custody}</span>
-              </p>
-              <LuDot size={35} className='text-cyan mx-auto' />
-              <p>
-                Autor: <span className='font-semibold'>{book.author}</span>
-              </p>
-              <LuDot size={35} className='text-cyan mx-auto' />
-              <p>
-                Žánr: <span className='font-semibold'>{book.genre}</span>
-              </p>
+            <div className='grid sm:flex grid-cols-1 sm:text-base text-sm items-center font-normal pt-5'>
+              <div className='flex items-center'>
+                <LuDot size={35} className='text-cyan sm:hidden' />
+                <p>
+                  Vazba: <span className='font-semibold'>{book.custody}</span>
+                </p>
+              </div>
+
+              <LuDot size={35} className='text-cyan sm:flex hidden' />
+
+              <div className='flex items-center'>
+                <LuDot size={35} className='text-cyan sm:hidden' />
+
+                <p>
+                  Žánr: <span className='font-semibold'>{book.genre}</span>
+                </p>
+              </div>
+            </div>
+            <div className='grid sm:flex grid-cols-1 sm:text-base text-sm items-center font-normal'>
+              <div className='flex items-center'>
+                <LuDot size={35} className='text-cyan sm:hidden' />
+                <p>
+                  Autor: <span className='font-semibold'>{book.author}</span>
+                </p>
+              </div>
+
+              <LuDot size={35} className='text-cyan sm:flex hidden' />
+
+              <div className='flex items-center'>
+                <LuDot size={35} className='text-cyan sm:hidden' />
+                <p>
+                  Ilustrátorka: <span className='font-semibold'>{book.illustrator}</span>
+                </p>
+              </div>
             </div>
             <p className='font-medium sm:text-lg text-sm pt-5'>{book.description}</p>
             <Link className='flex items-start pt-5' href={'#more-info'}>
