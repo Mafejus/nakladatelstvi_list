@@ -36,16 +36,14 @@ export default function RootLayout({
   return (
     <html lang='en'>
       <head>
-        {/* <Script async src='https://www.googletagmanager.com/gtag/js?id=G-PCHLS0BV8R'></Script>
-        <Script id='google-analytics'>
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            
-            gtag('config', 'G-PCHLS0BV8R');
-            `}
-        </Script> */}
+        <Script async src='https://www.googletagmanager.com/gtag/js?id=G-65K2LX8J3D'></Script>
+        <Script>
+          {` window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+
+          gtag('config', 'G-65K2LX8J3D');`}
+        </Script>
       </head>
       <body className={inter.className}>
         <div className='text-white font-serif'>
