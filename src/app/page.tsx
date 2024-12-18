@@ -61,7 +61,7 @@ export default function Home(this: any) {
                     nemohla jinak a opět začala tvořit...
                   </p>
                 </div>
-                <LinkButton className='sm:text-xl text-base' variant='secondary' href={'/o-nas'}>
+                <LinkButton className='sm:text-xl text-base' variant='secondary' href={'/centrum'}>
                   zjistit více
                 </LinkButton>
               </MotionDiv>
