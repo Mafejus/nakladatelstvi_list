@@ -15,14 +15,14 @@ function Novinky() {
           <div>
             {NewsData.map((New, i) => (
               <>
-                {i <= 2 && (
+                {i <= 10 && (
                   <div className='max-w-4xl mx-auto'>
                     <div
                       className={`flex flex-wrap gap-16 mx-auto max-w-4xl py-20 ${
                         i % 2 === 0 ? 'flex-row' : 'flex-row-reverse'
                       }`}>
                       <Image
-                        className='rounded-lg sm:w-[250px] w-[150px]'
+                        className='rounded-lg sm:w-[250px] h-full w-[150px]'
                         src={New.image}
                         alt={New.image}
                         width={250}

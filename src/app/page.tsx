@@ -136,7 +136,7 @@ export default function Home(this: any) {
                         i % 2 === 0 ? 'flex-row' : 'flex-row-reverse'
                       }`}>
                       <Image
-                        className='rounded-lg sm:w-[250px] w-[150px]'
+                        className='rounded-lg sm:w-[250px] h-full w-[150px]'
                         src={New.image}
                         alt={New.image}
                         width={250}
