@@ -55,7 +55,7 @@ export default function MyCarousel({
       transitionDuration={transitionDuration}
       renderButtonGroupOutside={renderButtonGroupOutside}
       renderDotsOutside={renderDotsOutside}
-      className={className}>
+      className={className + ' z-0'}>
       {children}
     </Carousel>
   );

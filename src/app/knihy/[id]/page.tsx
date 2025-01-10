@@ -129,13 +129,16 @@ function BookPage() {
                       ))}
                     </p>
                   </div>
-                  <video
-                    height={200}
-                    width={600}
-                    className='sm:w-[600px] w-[350px] max-h-96 max-w-2xl'
-                    src={Book.video}
-                    controls
-                  />
+                  <div>
+                    <h4 className='text-center pb-5 text-lg sm:text-xl'>Video úryvek</h4>
+                    <video
+                      height={200}
+                      width={600}
+                      className='sm:w-[600px] w-[350px] max-h-96 max-w-2xl'
+                      src={Book.video}
+                      controls
+                    />
+                  </div>
                 </MotionDiv>
               )}
               {activeSection === 'author' && (
