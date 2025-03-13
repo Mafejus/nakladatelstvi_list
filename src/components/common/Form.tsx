@@ -58,6 +58,13 @@ function Form() {
       <form className='max-w-96 mx-auto sm:px-0 px-10' ref={form} onSubmit={sendEmail}>
         <div className='grid gap-6 mb-6 grid-cols-1'>
           <div>
+            <input
+              type='text'
+              className='hidden'
+              name='toEmail'
+              value={'kontakt@nextsocials.cz'}
+              readOnly
+            />
             <label
               htmlFor='first_name'
               className='block mb-2 text-black rounded-xl text-sm font-medium'>
