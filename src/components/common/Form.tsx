@@ -62,7 +62,7 @@ function Form() {
               type='text'
               className='hidden'
               name='toEmail'
-              value={'kontakt@nextsocials.cz'}
+              value={'dostalova72@seznam.cz'}
               readOnly
             />
             <label
