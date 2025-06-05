@@ -2,7 +2,7 @@ import { NewsType } from './types/news.types';
 
 export const NewsData: Array<NewsType> = [
   {
-    title: 'Otevřené setkání srdcí s Helenou Máslovou',
+    title: 'Soukromé setkání srdcí s Helenou Máslovou',
     image: '/setkaniHM.jpg',
     description:
       'Soukromé setkání srdcí s Helenou Máslovou v Praze dne 8.10..2025. Opět vznikla myšlenka sdílet otázky a následně odpovědi v malém počtu lidí. V měsíci říjnu s Helena Máslová jen pro dvě desítky lidí. V ateliéru plném květin a jinak plynoucího času se sejdeme v 17:30 hodin. Pozdravíme se a občerstvíme a úplně pod střechou na vyhřáté podlaze se posadíme a v klidu můžeme rozebrat otázky a vytvořit si svůj vlastní náhled na téma, které se bude probírat. Žádné záznamy na YouTube z tohoto privátního sezení nebudou. ​Jakmile se podle pořadí emailů, plateb vyčerpá kapacita, nemůžeme dát další vstupenky, až na další případné setkání.',
