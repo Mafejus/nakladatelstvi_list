@@ -10,7 +10,7 @@ export const NewsData: Array<NewsType> = [
       'Adresa: Moskevská 42/448, Praha 10 Vršovice, kousek od Vršovického náměstí. Zvonek dole Dostálová, 5. patro bez výtahu. Po domě až nahoru, prosím potichu:) Dne 8.10.bude otevřeno pro zvané od 17:30 do 21:30 hodin. Email na objednání vstupenky na dostalova72@seznam.cz telefon: Helena Dostálová 777 666 091, po zaplacení potvrdíme Vaši účast, na Váš email jako elektronickou vstupenku. Děkuji',
   },
   {
-    title: 'Otevřené setkání srdcí s Danielem',
+    title: 'Otevřené setkání srdcí s Danielem - Zrušeno',
     image: '/setkaniD.jpg',
     description:
       'Pořádám - Soukromé setkání srdcí. Avšak po energetickém telefonátu s Daniel Aladim jsem se rozhodla pro - Otevřené setkání, které se bude konat v Praze dne 19.6.2025. V ateliéru plném květin a jinak plynoucího času se sejdeme v 17:30 hodin. Pozdravíme se a občerstvíme a úplně pod střechou se posadíme a v klidu můžeme rozebrat otázky a vytvořit si svůj vlastní náhled na téma, které se bude probírat. Myslím, že to bude velmi zajímavé a těším se. Jakmile se podle pořadí emailů, plateb vyčerpá kapacita, nemůžeme dát další vstupenku. Její cena je- 350kč. Po uhrazení na účet 222830704/0300 zašlu potvrzení na Váš email, který uveďte do platby.',
