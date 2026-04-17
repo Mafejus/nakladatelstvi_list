@@ -2,12 +2,13 @@ import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { BookData } from '@/utils/BookUtils';
-import { NewsData } from '@/utils/NewsUtils';
+import { BlogData } from '@/utils/BlogUtils';
 import Layout from '@/components/layouts/layout';
 import MotionDiv from '@/components/common/MotionDiv';
 import MyCarousel from '@/components/common/MyCarousel';
 import LinkButton from '@/components/common/LinkButton';
 import HeaderImage from '@/components/common/HeaderImage';
+import Hero from '@/components/home/HeroVariants';
 
 export default function Home(this: any) {
   const responsive = {
@@ -32,25 +33,20 @@ export default function Home(this: any) {
   return (
     <div>
       <main className='pt-20'>
-        <div className='sm:flex hidden'>
-          <HeaderImage image={'/Home-list.svg'} header={'Nakladatelsví List'}></HeaderImage>
-        </div>
-        <div className='sm:hidden flex'>
-          <HeaderImage image={'/Home-list2.png'} header={'Nakladatelsví List'}></HeaderImage>
-        </div>
+        <Hero />
 
         {/* o nakladatelstvi */}
-        <section className='bg-cyan h-fit py-20'>
+        <section className='bg-white text-cyan-dark h-fit py-20'>
           <Layout>
             <MotionDiv delay={0.2} className='w-fit mx-auto'>
-              <h2 className='font-serif font-semibold sm:text-6xl text-4xl'>O nakladatelství</h2>
-              <div className='h-[1.5px] mx-auto mb-20 sm:mb-10 bg-white w-full'></div>
+              <h2 className='font-serif font-semibold sm:text-6xl text-4xl text-cyan'>O nakladatelství</h2>
+              <div className='h-[1.5px] mx-auto mb-20 sm:mb-10 bg-cyan-light w-full'></div>
             </MotionDiv>
 
             <div className='flex flex-wrap justify-between sm:pt-20'>
               <MotionDiv delay={0.4}>
                 <div className='max-w-lg   pb-10'>
-                  <p className='text-base sm:text-xl font-normal'>
+                  <p className='text-base sm:text-xl font-normal leading-relaxed text-slate-800'>
                     V dobách mého dětství mi bylo sděleno, že nemohu a nedokážu psát. Psala jsem a
                     vlastně stále píšu, když mě nehlídá počítač – zrcadlově. <br />
                     <br /> Svět příběhů jsem ale navzdory nezvládnutí češtiny milovala, a tak jsem
@@ -61,24 +57,62 @@ export default function Home(this: any) {
                     nemohla jinak a opět začala tvořit...
                   </p>
                 </div>
-                <LinkButton className='sm:text-xl text-base' variant='secondary' href={'/centrum'}>
+                <LinkButton className='sm:text-xl text-base' variant='primary' href={'/centrum'}>
                   zjistit více
                 </LinkButton>
               </MotionDiv>
 
               <MotionDiv delay={0.6}>
                 <Image
-                  className='rounded-2xl mt-10 sm:mt-0'
+                  className='rounded-2xl mt-10 sm:mt-0 shadow-lg'
                   width={500}
                   height={300}
                   src={'/listLogoMake.jpg'}
                   alt={'logo nakladatelstvi'}
                 />
-                <p className='text-center sm:text-base text-sm mx-auto max-w-md pt-5'>
+                <p className='text-center sm:text-base text-sm mx-auto max-w-md pt-5 text-slate-600'>
                   "Člověk si díky knihám může ověřit v jakém příběhu se nachází a v jaký příběh
                   věří"
                 </p>
               </MotionDiv>
+            </div>
+          </Layout>
+        </section>
+
+        {/* O Helene */}
+        <section className='bg-cyan text-white h-fit py-24'>
+          <Layout>
+            <div className='flex flex-col lg:flex-row gap-16 lg:gap-24 items-center justify-between max-w-6xl mx-auto'>
+              
+              <MotionDiv delay={0.3} className='w-full lg:w-1/2'>
+                <div className='w-fit mb-8'>
+                  <h2 className='font-serif font-semibold sm:text-6xl text-4xl'>Helena</h2>
+                  <div className='h-[2px] mt-4 bg-white w-1/2'></div>
+                </div>
+                <div className='pb-10'>
+                  <p className='text-base sm:text-xl font-normal leading-relaxed text-white/95'>
+                    Psaní a tvorba knih jsou mým celoživotním posláním. Nakladatelství List vzniklo z potřeby sdílet s vámi magické a inspirativní příběhy, které prosvětlí vaše dny.
+                    Podívejte se blíže na mou cestu a zjistěte, jak vzniká každý tištěný list.
+                  </p>
+                </div>
+                <LinkButton className='sm:text-xl text-base' variant='secondary' href={'/helena'}>
+                  Zjistit více o mně
+                </LinkButton>
+              </MotionDiv>
+
+              <MotionDiv delay={0.5} className='w-full lg:w-1/2 flex justify-center lg:justify-end'>
+                <div className='relative w-[260px] h-[330px] sm:w-[320px] sm:h-[400px] bg-white p-4 shadow-2xl rotate-3 hover:rotate-0 transition-transform duration-500'>
+                  <div className='relative w-full h-full border border-gray-200'>
+                    <Image
+                      src={'/helena.jpg'}
+                      alt={'Portrét Heleny'}
+                      fill
+                      className='object-cover'
+                    />
+                  </div>
+                </div>
+              </MotionDiv>
+
             </div>
           </Layout>
         </section>
@@ -119,44 +153,39 @@ export default function Home(this: any) {
         </div>
       </div>
 
-      {/* novinky */}
+      {/* blog */}
       <section className='bg-cyan h-fit py-20 text-white mx-auto'>
         <Layout>
           <div className='w-fit mx-auto'>
-            <h2 className='font-serif font-medium text-5xl sm:text-7xl'>Novinky</h2>
-            <div className='h-[1.5px] mx-auto mb-10 bg-white w-48 sm:w-64'></div>
+            <h2 className='font-serif font-medium text-5xl sm:text-7xl'>Blog</h2>
+            <div className='h-[1.5px] mx-auto mb-16 bg-white w-32 sm:w-48'></div>
           </div>
-          <div>
-            {NewsData.map((New, i) => (
-              <>
-                {i <= 2 && (
-                  <div className='max-w-4xl mx-auto'>
-                    <div
-                      className={`flex flex-wrap gap-16 mx-auto max-w-4xl py-20 ${
-                        i % 2 === 0 ? 'flex-row' : 'flex-row-reverse'
-                      }`}>
-                      <Image
-                        className='rounded-lg sm:w-[250px] h-full w-[150px]'
-                        src={New.image}
-                        alt={New.image}
-                        width={250}
-                        height={300}
-                      />
-                      <div className='max-w-xl'>
-                        <h4 className='sm:text-5xl text-3xl font-semibold'>{New.title}</h4>
-                        <p className='font-normal sm:text-xl text-base pt-3'>{New.description}</p>
-                        <p className='font-normal sm:text-xl text-base pt-5'>{New.description2}</p>
-                      </div>
-                    </div>
-                    <div className='h-[1px] bg-white w-full'></div>
+          
+          <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto'>
+            {BlogData.slice(0, 3).map((post, i) => (
+              <div key={i} className='flex flex-col bg-cyan-dark/30 rounded-xl overflow-hidden hover:bg-cyan-dark/50 transition-colors duration-300'>
+                <div className='relative h-[250px] w-full'>
+                  <Image
+                    className='object-cover'
+                    src={post.image}
+                    alt={post.title}
+                    fill
+                  />
+                  <div className='absolute top-4 left-4 bg-white text-cyan-dark px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider'>
+                    {post.category}
                   </div>
-                )}
-              </>
+                </div>
+                <div className='p-6 flex flex-col flex-grow'>
+                  <div className='text-sm text-cyan-light mb-2'>{post.date}</div>
+                  <h4 className='font-serif text-2xl font-semibold mb-4 leading-tight'>{post.title}</h4>
+                  <p className='text-slate-200 text-sm mb-6 flex-grow line-clamp-3'>{post.excerpt}</p>
+                </div>
+              </div>
             ))}
           </div>
 
-          <div className='flex justify-center pt-10'>
-            <LinkButton className='p-20 sm:text-xl text-base' variant='secondary' href={'/novinky'}>
+          <div className='flex justify-center pt-16'>
+            <LinkButton className='sm:text-xl text-base' variant='secondary' href={'/blog'}>
               Zobrazit více
             </LinkButton>
           </div>

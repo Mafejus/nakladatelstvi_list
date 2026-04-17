@@ -28,8 +28,12 @@ export default function NavigationBar() {
       link: '/centrum',
     },
     {
-      labe: 'Novinky',
-      link: '/novinky',
+      labe: 'Blog',
+      link: '/blog',
+    },
+    {
+      labe: 'Helena',
+      link: '/helena',
     },
     {
       labe: 'Kontakt',
