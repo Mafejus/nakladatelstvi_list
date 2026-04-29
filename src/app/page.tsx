@@ -35,6 +35,39 @@ export default function Home(this: any) {
       <main className='pt-20'>
         <Hero />
 
+        {/* knihy */}
+        <div className=''>
+          <div className='text-cyan bg-white pt-10 pb-20'>
+            <div className='w-fit mx-auto'>
+              <h2 className='font-serif font-medium text-5xl sm:text-7xl'>Moje knihy</h2>
+              <div className='h-[1.5px] mx-auto mb-20 sm:mb-10 bg-cyan-light w-full'></div>
+            </div>
+
+            <MyCarousel responsive={responsive} className='max-w-6xl mx-auto'>
+              {BookData.map((book) => (
+                <div
+                  key={book.price}
+                  className='text-center flex flex-wrap justify-center items-center'>
+                  <Link href={book.link}>
+                    <div className='font-normal'>
+                      <Image
+                        className='sm:w-[300px] mx-auto w-[200px] transition-transform duration-300 hover:scale-105'
+                        width={300}
+                        height={400}
+                        src={book.image}
+                        alt={book.title}></Image>
+                      <h3 className='font-serif pt-4 font-semibold text-xl sm:text-2xl'>
+                        {book.title}
+                      </h3>
+                      <p className='font-semibold text-xl text-cyan-light mt-1'>{book.price} Kč</p>
+                    </div>
+                  </Link>
+                </div>
+              ))}
+            </MyCarousel>
+          </div>
+        </div>
+
         {/* o nakladatelstvi */}
         <section className='bg-white text-cyan-dark h-fit py-20'>
           <Layout>
@@ -117,41 +150,6 @@ export default function Home(this: any) {
           </Layout>
         </section>
       </main>
-
-      {/* knihy */}
-      <div className=''>
-        <div className='text-cyan bg-white py-20'>
-          <div className='w-fit mx-auto'>
-            <h2 className='font-serif font-medium text-5xl sm:text-7xl'>Knihy</h2>
-            <div className='h-[1.5px] mx-auto mb-20 sm:mb-10 bg-cyan-light w-full'></div>
-          </div>
-
-          <MyCarousel responsive={responsive} className='max-w-6xl mx-auto'>
-            {BookData.map((book) => (
-              <div
-                key={book.price}
-                className='text-center flex flex-wrap justify-center items-center'>
-                <Link href={book.link}>
-                  <div className='font-normal'>
-                    <Image
-                      className='sm:w-[300px] mx-auto w-[200px]'
-                      width={300}
-                      height={400}
-                      src={book.image}
-                      alt={book.title}></Image>
-                    <h3 className='font-serif pt-2 font-semibold text-xl sm:text-2xl'>
-                      {book.title}
-                    </h3>
-                    <p className='font-semibold text-xl'>{book.price} Kč</p>
-                    <p>{book.author}</p>
-                    <p>{book.genre}</p>
-                  </div>
-                </Link>
-              </div>
-            ))}
-          </MyCarousel>
-        </div>
-      </div>
 
       {/* blog */}
       <section className='bg-cyan h-fit py-20 text-white mx-auto'>
