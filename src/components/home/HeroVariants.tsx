@@ -6,15 +6,16 @@ import MotionDiv from '@/components/common/MotionDiv';
 const Hero = () => {
   return (
     <div 
-      className='relative overflow-hidden h-[750px] sm:h-[850px] w-screen xl:w-full md:w-full flex items-center justify-center'
+      className='relative overflow-hidden h-[750px] sm:h-[850px] w-full flex items-center justify-center'
     >
       {/* The original photo as background with a slight blur/darkening so the foreground text/image stand out */}
       <div 
         className="absolute inset-0" 
         style={{ 
-          backgroundImage: `url("/Home-list.svg")`, 
+          backgroundImage: `url("/Home-list-clean.jpg")`, 
           backgroundSize: 'cover', 
-          backgroundPosition: 'center'
+          backgroundPosition: 'center',
+          filter: 'brightness(0.7)'
         }}
       ></div>
       
