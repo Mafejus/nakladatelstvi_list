@@ -6,7 +6,7 @@ import MotionDiv from '@/components/common/MotionDiv';
 const Hero = () => {
   return (
     <div 
-      className='relative overflow-hidden h-[750px] sm:h-[850px] w-full flex items-center justify-center'
+      className='relative overflow-hidden h-[500px] sm:h-[600px] lg:h-[700px] w-full flex items-center justify-center bg-[#FFF8ED]'
     >
       {/* The original photo as background with a slight blur/darkening so the foreground text/image stand out */}
       <div 
@@ -19,16 +19,16 @@ const Hero = () => {
         }}
       ></div>
       
-      <div className='relative z-10 flex flex-col items-center justify-between h-full py-16 px-4 w-full'>
+      <div className='relative z-10 flex flex-col items-center justify-between h-full py-8 sm:py-12 px-4 w-full'>
         
-        <MotionDiv delay={0.2} className='text-center mt-4'>
-          <h1 className='text-6xl sm:text-8xl lg:text-9xl text-white font-serif font-bold tracking-widest drop-shadow-2xl'>
+        <MotionDiv delay={0.2} className='text-center mt-2'>
+          <h1 className='text-5xl sm:text-7xl lg:text-8xl text-white font-serif font-bold tracking-widest drop-shadow-2xl'>
             Helena
           </h1>
         </MotionDiv>
         
         <MotionDiv delay={0.4} className='relative flex flex-col items-center z-20 flex-grow justify-center w-full'>
-          <div className='relative w-full max-w-[400px] h-[350px] sm:max-w-[500px] sm:h-[500px]'>
+          <div className='relative w-full max-w-[300px] h-[250px] sm:max-w-[400px] sm:h-[350px] lg:max-w-[450px] lg:h-[400px]'>
             <Image 
               src='/IMG-20260417-WA0001__2_-removebg-preview.png' 
               alt='Helena' 
@@ -39,8 +39,8 @@ const Hero = () => {
           </div>
         </MotionDiv>
         
-        <MotionDiv delay={0.6} className='text-center mb-4'>
-          <h2 className='text-4xl sm:text-6xl lg:text-7xl text-white font-serif font-semibold tracking-widest drop-shadow-2xl'>
+        <MotionDiv delay={0.6} className='text-center mb-2'>
+          <h2 className='text-3xl sm:text-5xl lg:text-6xl text-white font-serif font-semibold tracking-widest drop-shadow-2xl'>
             Nakladatelství List
           </h2>
         </MotionDiv>
