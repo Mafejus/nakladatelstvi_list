@@ -19,16 +19,16 @@ const Hero = () => {
         }}
       ></div>
       
-      <div className='relative z-10 flex flex-col items-center justify-between h-full py-8 sm:py-12 px-4 w-full'>
+      <div className='relative z-10 flex flex-col items-center justify-between h-full py-8 sm:py-16 px-4 w-full'>
         
         <MotionDiv delay={0.2} className='text-center mt-2'>
-          <h1 className='text-5xl sm:text-7xl lg:text-8xl text-white font-serif font-bold tracking-widest drop-shadow-2xl'>
+          <h1 className='text-4xl sm:text-5xl lg:text-6xl text-white font-serif font-bold tracking-widest drop-shadow-2xl'>
             Helena
           </h1>
         </MotionDiv>
         
         <MotionDiv delay={0.4} className='relative flex flex-col items-center z-20 flex-grow justify-center w-full'>
-          <div className='relative w-full max-w-[300px] h-[250px] sm:max-w-[400px] sm:h-[350px] lg:max-w-[450px] lg:h-[400px]'>
+          <div className='relative w-full max-w-[220px] h-[180px] sm:max-w-[280px] sm:h-[240px] lg:max-w-[320px] lg:h-[280px]'>
             <Image 
               src='/IMG-20260417-WA0001__2_-removebg-preview.png' 
               alt='Helena' 
@@ -40,7 +40,7 @@ const Hero = () => {
         </MotionDiv>
         
         <MotionDiv delay={0.6} className='text-center mb-2'>
-          <h2 className='text-3xl sm:text-5xl lg:text-6xl text-white font-serif font-semibold tracking-widest drop-shadow-2xl'>
+          <h2 className='text-2xl sm:text-3xl lg:text-4xl text-white font-serif font-semibold tracking-widest drop-shadow-2xl'>
             Nakladatelství List
           </h2>
         </MotionDiv>
