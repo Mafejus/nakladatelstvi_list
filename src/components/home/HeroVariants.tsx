@@ -12,10 +12,9 @@ const Hero = () => {
       <div 
         className="absolute inset-0" 
         style={{ 
-          backgroundImage: `url("/IMG-20260417-WA0001 (2).jpg")`, 
+          backgroundImage: `url("/Home-list.svg")`, 
           backgroundSize: 'cover', 
-          backgroundPosition: 'center',
-          filter: 'brightness(0.6) blur(4px)'
+          backgroundPosition: 'center'
         }}
       ></div>
       
