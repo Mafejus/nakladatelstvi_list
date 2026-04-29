@@ -19,10 +19,10 @@ const Hero = () => {
         }}
       ></div>
       
-      <div className='relative z-10 flex flex-col items-center justify-center h-full px-4 w-full gap-4 sm:gap-8'>
+      <div className='relative z-10 flex flex-col items-center justify-center h-full px-4 w-full gap-4 sm:gap-4'>
         
         <MotionDiv delay={0.2} className='text-center'>
-          <h1 className='text-4xl sm:text-5xl lg:text-6xl text-white font-serif font-bold tracking-widest drop-shadow-2xl'>
+          <h1 className='text-4xl sm:text-5xl lg:text-8xl text-white font-serif font-bold tracking-widest drop-shadow-2xl'>
             Helena
           </h1>
         </MotionDiv>
@@ -40,7 +40,7 @@ const Hero = () => {
         </MotionDiv>
         
         <MotionDiv delay={0.6} className='text-center'>
-          <h2 className='text-2xl sm:text-3xl lg:text-4xl text-white font-serif font-semibold tracking-widest drop-shadow-2xl'>
+          <h2 className='text-2xl sm:text-3xl lg:text-5xl text-white font-serif font-semibold tracking-widest drop-shadow-2xl'>
             Nakladatelství List
           </h2>
         </MotionDiv>
