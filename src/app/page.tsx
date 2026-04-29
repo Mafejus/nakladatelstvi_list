@@ -37,10 +37,10 @@ export default function Home(this: any) {
 
         {/* knihy */}
         <div className=''>
-          <div className='text-cyan bg-white pt-10 pb-20'>
+          <div className='text-white bg-cyan pt-10 pb-20'>
             <div className='w-fit mx-auto'>
               <h2 className='font-serif font-medium text-5xl sm:text-7xl'>Moje knihy</h2>
-              <div className='h-[1.5px] mx-auto mb-20 sm:mb-10 bg-cyan-light w-full'></div>
+              <div className='h-[1.5px] mx-auto mb-20 sm:mb-10 bg-white w-full'></div>
             </div>
 
             <MyCarousel responsive={responsive} className='max-w-6xl mx-auto'>
@@ -59,7 +59,7 @@ export default function Home(this: any) {
                       <h3 className='font-serif pt-4 font-semibold text-xl sm:text-2xl'>
                         {book.title}
                       </h3>
-                      <p className='font-semibold text-xl text-cyan-light mt-1'>{book.price} Kč</p>
+                      <p className='font-semibold text-xl text-white/90 mt-1'>{book.price} Kč</p>
                     </div>
                   </Link>
                 </div>
@@ -152,16 +152,16 @@ export default function Home(this: any) {
       </main>
 
       {/* blog */}
-      <section className='bg-cyan h-fit py-20 text-white mx-auto'>
+      <section className='bg-white h-fit py-20 text-cyan-dark mx-auto'>
         <Layout>
           <div className='w-fit mx-auto'>
-            <h2 className='font-serif font-medium text-5xl sm:text-7xl'>Blog</h2>
-            <div className='h-[1.5px] mx-auto mb-16 bg-white w-32 sm:w-48'></div>
+            <h2 className='font-serif font-medium text-5xl sm:text-7xl text-cyan'>Blog</h2>
+            <div className='h-[1.5px] mx-auto mb-16 bg-cyan-light w-32 sm:w-48'></div>
           </div>
           
           <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto'>
             {BlogData.slice(0, 3).map((post, i) => (
-              <div key={i} className='flex flex-col bg-cyan-dark/30 rounded-xl overflow-hidden hover:bg-cyan-dark/50 transition-colors duration-300'>
+              <div key={i} className='flex flex-col bg-cyan/5 rounded-xl overflow-hidden hover:bg-cyan/10 transition-colors duration-300 shadow-sm'>
                 <div className='relative h-[250px] w-full'>
                   <Image
                     className='object-cover'
@@ -169,21 +169,21 @@ export default function Home(this: any) {
                     alt={post.title}
                     fill
                   />
-                  <div className='absolute top-4 left-4 bg-white text-cyan-dark px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider'>
+                  <div className='absolute top-4 left-4 bg-cyan text-white px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider'>
                     {post.category}
                   </div>
                 </div>
                 <div className='p-6 flex flex-col flex-grow'>
-                  <div className='text-sm text-cyan-light mb-2'>{post.date}</div>
+                  <div className='text-sm text-cyan mb-2'>{post.date}</div>
                   <h4 className='font-serif text-2xl font-semibold mb-4 leading-tight'>{post.title}</h4>
-                  <p className='text-slate-200 text-sm mb-6 flex-grow line-clamp-3'>{post.excerpt}</p>
+                  <p className='text-slate-600 text-sm mb-6 flex-grow line-clamp-3'>{post.excerpt}</p>
                 </div>
               </div>
             ))}
           </div>
 
           <div className='flex justify-center pt-16'>
-            <LinkButton className='sm:text-xl text-base' variant='secondary' href={'/blog'}>
+            <LinkButton className='sm:text-xl text-base' variant='primary' href={'/blog'}>
               Zobrazit více
             </LinkButton>
           </div>
@@ -191,18 +191,18 @@ export default function Home(this: any) {
       </section>
 
       {/* centrum */}
-      <section className='h-fit bg-white text-cyan py-20'>
+      <section className='h-fit bg-cyan text-white py-20'>
         <Layout>
           <div className='w-fit mx-auto'>
             <h2 className='font-serif font-medium text-5xl sm:text-7xl'>Centrum</h2>
-            <div className='h-[1.5px] mx-auto mb-10 bg-cyan-light sm:w-64'></div>
+            <div className='h-[1.5px] mx-auto mb-10 bg-white sm:w-64'></div>
           </div>
 
           <div className='flex flex-wrap justify-between pt-10 sm:pt-20'>
             <div>
               <h3 className='text-2xl sm:text-4xl font-semibold'>MEZI NEBEM A ZEMÍ</h3>
               <div className='max-w-xl py-10'>
-                <p className='font-normal text-base sm:text-xl'>
+                <p className='font-normal text-base sm:text-xl text-white/95'>
                   Centrum, na Moskevské 42. Prostor MEZI NEBEM A ZEMÍ tak to nazývali lidé, kteří
                   zde trávili čas. <br />
                   <br /> Když jsme ho koupili, bylo v dezolátním stavu, ale s pomocí rodiny, hlavně
@@ -212,7 +212,7 @@ export default function Home(this: any) {
                   centrum, kde lidé přicházejí a odcházejí s novou inspirací, jako hvězdy.
                 </p>
               </div>
-              <LinkButton className='text-base sm:text-xl' href={'/centrum'}>
+              <LinkButton className='text-base sm:text-xl' variant='secondary' href={'/centrum'}>
                 zjistit více
               </LinkButton>
             </div>
@@ -228,13 +228,13 @@ export default function Home(this: any) {
       </section>
 
       {/* YTB a herohero */}
-      <section className='bg-cyan h-fit py-20 text-white mx-auto'>
+      <section className='bg-white h-fit py-20 text-cyan-dark mx-auto'>
         <Layout>
           <div className='mx-auto'>
-            <h2 className='font-serif text-center font-medium text-3xl sm:text-7xl'>
+            <h2 className='font-serif text-cyan text-center font-medium text-3xl sm:text-7xl'>
               HeroHero & YouTube
             </h2>
-            <div className='h-[1.5px] mx-auto mb-10 bg-white w-full max-w-2xl'></div>
+            <div className='h-[1.5px] mx-auto mb-10 bg-cyan-light w-full max-w-2xl'></div>
           </div>
 
           <div className='max-w-4xl flex justify-center mx-auto py-20 text-2xl font-medium'>
