@@ -85,7 +85,6 @@ export const BookData: Array<BookType> = [
       'O Šuplíčku, ve kterém jsou uschované pohádky jedné starostlivé kuchařky a Šuplíček je vypráví.',
     authorDescription:
       'Píšu doma, byl to můj sen psát a starat se o domov. Jak to, ale bývá v mládí jsem procestovala půl světa. Žila po hotelích a pronájmech. Svět i bývalá práce(super vize a vizáž) byla veškerá má náplň a opravdu jsem vedla skvělý život.\n Na můj vkus, ale postrádal jakési kořeny. Toužila jsem někde zakotvit a stalo se. V domě s kachlovými kamny spřádám své příběhy a píšu mezi svíčkovou a pečením buchet. Pohádka-Ponorka v kuchyni a všechny šuplíkové pohádky na herohero jsou o mě.\n Co více tedy psát? Poslechněte si je a čtěte knihy, které jsem napsala. Tam se dozvíte vše, jak se setkávám v příbězích s bytostmi z prvního života, kniha -Madlen? Jak procházím přes Tajemnou věž do vesmíru, kniha -Tajemná věž a kouzlo z ní. Jak se dokážu setkat na konci vesmíru s Proměnou. Spřátelit se se strakou Zlobyndou a vílou Vůňenkou kniha -Dech stromu.\n A poznat svět v horách, kde bydlí Velcí lidé z připravované knihy. A mnoho dalšího, co nás společně čeká najdete v nakladatelství List.',
-    custody: 'není',
     type: 'kniha',
   },
 ];

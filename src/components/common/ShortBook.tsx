@@ -19,11 +19,18 @@ export default function ShortBook({ book }: { book: BookType }) {
               width={250}
               height={300}
             />
-            <div className='grid sm:flex grid-cols-5 items-center px-3 sm:px-0 justify-center font-normal pt-5'>
-              <p>
-                Vazba: <span className='font-semibold'>{book.custody}</span>
-              </p>
-              <LuDot size={35} className='text-cyan mx-auto' />
+            <div
+              className={`grid sm:flex ${
+                book.custody ? 'grid-cols-5' : 'grid-cols-3'
+              } items-center px-3 sm:px-0 justify-center font-normal pt-5`}>
+              {book.custody && (
+                <>
+                  <p>
+                    Vazba: <span className='font-semibold'>{book.custody}</span>
+                  </p>
+                  <LuDot size={35} className='text-cyan mx-auto' />
+                </>
+              )}
               <p>
                 Autor: <span className='font-semibold'>{book.author}</span>
               </p>

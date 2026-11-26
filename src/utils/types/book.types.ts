@@ -17,6 +17,6 @@ export interface BookType {
   longDescription?: string;
   excerpt?: string;
   authorDescription: string;
-  custody: string;
+  custody?: string;
   type: string;
 }

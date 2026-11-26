@@ -55,14 +55,18 @@ export default function MainBook({ book }: { book: BookType }) {
               />
             </MotionDiv>
             <div className='grid sm:flex grid-cols-1 sm:text-base text-sm items-center font-normal pt-5'>
-              <div className='flex items-center'>
-                <LuDot size={35} className='text-cyan sm:hidden' />
-                <p>
-                  Vazba: <span className='font-semibold'>{book.custody}</span>
-                </p>
-              </div>
+              {book.custody && (
+                <>
+                  <div className='flex items-center'>
+                    <LuDot size={35} className='text-cyan sm:hidden' />
+                    <p>
+                      Vazba: <span className='font-semibold'>{book.custody}</span>
+                    </p>
+                  </div>
 
-              <LuDot size={35} className='text-cyan sm:flex hidden' />
+                  <LuDot size={35} className='text-cyan sm:flex hidden' />
+                </>
+              )}
 
               <div className='flex items-center'>
                 <LuDot size={35} className='text-cyan sm:hidden' />
