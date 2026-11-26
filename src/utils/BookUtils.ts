@@ -3,6 +3,24 @@ import { BookType } from './types/book.types';
 // book data
 export const BookData: Array<BookType> = [
   {
+    id: 'suplikovy-pohadky',
+    title: 'Šuplíkovy pohádky',
+    author: 'Helena Dostálová',
+    illustrator: 'Anežka Horáková',
+    image: '/suplikovy-pohadky-obalka.jpg',
+    gallery: ['/suplikovy-pohadky-cover.jpg', '/suplikovy-pohadky-ilustrace.jpg'],
+    price: 178,
+    genre: 'Pohádka',
+    link: '/knihy/suplikovy-pohadky',
+    // TODO: doplnit finální URL videa na kanálu Rozhovory Heleny Dostálové
+    youtubeLabel: 'Rozhovory Heleny Dostálové',
+    description:
+      'O Šuplíčku, ve kterém jsou uschované pohádky jedné starostlivé kuchařky a Šuplíček je vypráví.',
+    authorDescription:
+      'Píšu doma, byl to můj sen psát a starat se o domov. Jak to, ale bývá v mládí jsem procestovala půl světa. Žila po hotelích a pronájmech. Svět i bývalá práce(super vize a vizáž) byla veškerá má náplň a opravdu jsem vedla skvělý život.\n Na můj vkus, ale postrádal jakési kořeny. Toužila jsem někde zakotvit a stalo se. V domě s kachlovými kamny spřádám své příběhy a píšu mezi svíčkovou a pečením buchet. Pohádka-Ponorka v kuchyni a všechny šuplíkové pohádky na herohero jsou o mě.\n Co více tedy psát? Poslechněte si je a čtěte knihy, které jsem napsala. Tam se dozvíte vše, jak se setkávám v příbězích s bytostmi z prvního života, kniha -Madlen? Jak procházím přes Tajemnou věž do vesmíru, kniha -Tajemná věž a kouzlo z ní. Jak se dokážu setkat na konci vesmíru s Proměnou. Spřátelit se se strakou Zlobyndou a vílou Vůňenkou kniha -Dech stromu.\n A poznat svět v horách, kde bydlí Velcí lidé z připravované knihy. A mnoho dalšího, co nás společně čeká najdete v nakladatelství List.',
+    type: 'kniha',
+  },
+  {
     id: 'tajemna-vez-a-kouzlo-v-ni',
     title: 'Tajemná věž a kouzlo v ní',
     author: 'Helena Dostálová',
@@ -68,22 +86,5 @@ export const BookData: Array<BookType> = [
     longDescription:
       'Pobaví se i kluci. Třeba když helikoptéra přistává na střeše Sovových mlýnů, nebo děti společně letí do Krkonoš na křídlech, které má Dech stromu. Je to bytost, která hlídá to nejdůležitější na světě. V poznání o čem celý příběh je, jim pomůže straka Zlobinda, víla Vůňenka a její kamarád Alív. Jméno kamaráda Vůněnky si otočte?\n V příběhu je mnoho dějů, ale i pocitů, které zažívají děti v běžném životě. Přátelství a v něm pevné spojení, které pomůže v těch nejtěžších chvílí. Strach ze tmy, ze zla, které je obrovské, když se podporuje. Vše, ale dobře skončí a pak následuje další kniha, už pro větší děti. Tajemná věž a kouzlo v ní, je pokračování knihy Dech Stromu.',
   },
-  {
-    id: 'suplikovy-pohadky',
-    title: 'Šuplíkovy pohádky',
-    author: 'Helena Dostálová',
-    illustrator: 'Anežka Horáková',
-    image: '/suplikovy-pohadky-obalka.jpg',
-    gallery: ['/suplikovy-pohadky-cover.jpg', '/suplikovy-pohadky-ilustrace.jpg'],
-    price: 178,
-    genre: 'Pohádka',
-    link: '/knihy/suplikovy-pohadky',
-    // TODO: doplnit finální URL videa na kanálu Rozhovory Heleny Dostálové
-    youtubeLabel: 'Rozhovory Heleny Dostálové',
-    description:
-      'O Šuplíčku, ve kterém jsou uschované pohádky jedné starostlivé kuchařky a Šuplíček je vypráví.',
-    authorDescription:
-      'Píšu doma, byl to můj sen psát a starat se o domov. Jak to, ale bývá v mládí jsem procestovala půl světa. Žila po hotelích a pronájmech. Svět i bývalá práce(super vize a vizáž) byla veškerá má náplň a opravdu jsem vedla skvělý život.\n Na můj vkus, ale postrádal jakési kořeny. Toužila jsem někde zakotvit a stalo se. V domě s kachlovými kamny spřádám své příběhy a píšu mezi svíčkovou a pečením buchet. Pohádka-Ponorka v kuchyni a všechny šuplíkové pohádky na herohero jsou o mě.\n Co více tedy psát? Poslechněte si je a čtěte knihy, které jsem napsala. Tam se dozvíte vše, jak se setkávám v příbězích s bytostmi z prvního života, kniha -Madlen? Jak procházím přes Tajemnou věž do vesmíru, kniha -Tajemná věž a kouzlo z ní. Jak se dokážu setkat na konci vesmíru s Proměnou. Spřátelit se se strakou Zlobyndou a vílou Vůňenkou kniha -Dech stromu.\n A poznat svět v horách, kde bydlí Velcí lidé z připravované knihy. A mnoho dalšího, co nás společně čeká najdete v nakladatelství List.',
-    type: 'kniha',
-  },
+
 ];
