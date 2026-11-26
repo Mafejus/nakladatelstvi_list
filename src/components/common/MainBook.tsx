@@ -80,15 +80,30 @@ export default function MainBook({ book }: { book: BookType }) {
                 </p>
               </div>
 
-              <LuDot size={35} className='text-cyan sm:flex hidden' />
+              {book.illustrator && (
+                <>
+                  <LuDot size={35} className='text-cyan sm:flex hidden' />
 
-              <div className='flex items-center'>
-                <LuDot size={35} className='text-cyan sm:hidden' />
-                <p>
-                  Ilustrátorka: <span className='font-semibold'>{book.illustrator}</span>
-                </p>
-              </div>
+                  <div className='flex items-center'>
+                    <LuDot size={35} className='text-cyan sm:hidden' />
+                    <p>
+                      Ilustrátorka: <span className='font-semibold'>{book.illustrator}</span>
+                    </p>
+                  </div>
+                </>
+              )}
             </div>
+            {book.tags && book.tags.length > 0 && (
+              <div className='flex flex-wrap gap-2 pt-4'>
+                {book.tags.map((tag) => (
+                  <span
+                    key={tag}
+                    className='bg-cyan-light text-sm rounded-3xl px-3 py-1 font-medium'>
+                    {tag}
+                  </span>
+                ))}
+              </div>
+            )}
             <p className='font-medium sm:text-lg text-sm pt-5'>{book.description}</p>
             <Link className='flex items-start pt-5' href={'#more-info'}>
               <p className='font-semibold text-base pr-2 text-cyan hover:text-lg duration-300 '>
@@ -104,8 +119,11 @@ export default function MainBook({ book }: { book: BookType }) {
           <div className='bg-gray-300 flex justify-between items-center rounded-2xl p-3'>
             <p className='sm:text-lg text-base'>Cena</p>
             <p className='sm:text-2xl text-xl'>{`${book.price} Kč`}</p>
-            <LinkButton href={book.buyLink} target='_blank' className='text-sm sm:text-base'>
-              Zakoupit
+            <LinkButton
+              href={book.buyLink ?? 'mailto:dostalova72@seznam.cz'}
+              target={book.buyLink ? '_blank' : undefined}
+              className='text-sm sm:text-base'>
+              {book.buyLink ? 'Zakoupit' : 'Objednat'}
             </LinkButton>
           </div>
 
@@ -135,30 +153,34 @@ export default function MainBook({ book }: { book: BookType }) {
                 </p>
               </MotionDiv>
             )}
-            {/* E-shop Order */}
-            <div className='flex justify-between items-center mt-4'>
-              <div className='flex items-center'>
-                <p className='sm:text-xl text-base font-semibold pr-2'>Objednat přes e-shop</p>
-                <MdOutlineShoppingCart className='text-cyan-500' size={20} />
+            {book.buyLink && (
+              <>
+              {/* E-shop Order */}
+              <div className='flex justify-between items-center mt-4'>
+                <div className='flex items-center'>
+                  <p className='sm:text-xl text-base font-semibold pr-2'>Objednat přes e-shop</p>
+                  <MdOutlineShoppingCart className='text-cyan-500' size={20} />
+                </div>
+                <IoInformationCircleOutline
+                  size={25}
+                  className='text-cyan-500 cursor-pointer'
+                  onClick={toggleShopInfo}
+                />
               </div>
-              <IoInformationCircleOutline
-                size={25}
-                className='text-cyan-500 cursor-pointer'
-                onClick={toggleShopInfo}
-              />
-            </div>
-            <Link href={book.buyLink} target='_blank' rel='noopener'>
-              <p className='text-gray-500 text-sm sm:text-base hover:underline'>
-                www.knihydobrovsky.cz
-              </p>
-            </Link>
-            {showShopInfo && (
-              <MotionDiv>
-                <p className='sm:text-sm text-xs text-gray-600 mt-2'>
-                  Knihu si můžete objednat v knihkupectví online nebo si ji koupit v kamenné
-                  prodejně.
+              <Link href={book.buyLink} target='_blank' rel='noopener'>
+                <p className='text-gray-500 text-sm sm:text-base hover:underline'>
+                  www.knihydobrovsky.cz
                 </p>
-              </MotionDiv>
+              </Link>
+              {showShopInfo && (
+                <MotionDiv>
+                  <p className='sm:text-sm text-xs text-gray-600 mt-2'>
+                    Knihu si můžete objednat v knihkupectví online nebo si ji koupit v kamenné
+                    prodejně.
+                  </p>
+                </MotionDiv>
+              )}
+              </>
             )}
           </div>
         </section>

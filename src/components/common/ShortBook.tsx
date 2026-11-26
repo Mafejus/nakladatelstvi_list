@@ -32,6 +32,17 @@ export default function ShortBook({ book }: { book: BookType }) {
                 Žánr: <span className='font-semibold'>{book.genre}</span>
               </p>
             </div>
+            {book.tags && book.tags.length > 0 && (
+              <div className='flex flex-wrap gap-2 pt-5 justify-center sm:justify-start'>
+                {book.tags.map((tag) => (
+                  <span
+                    key={tag}
+                    className='bg-cyan-light text-sm rounded-3xl px-3 py-1 font-medium'>
+                    {tag}
+                  </span>
+                ))}
+              </div>
+            )}
             <p className='font-medium sm:text-lg text-base pt-5 sm:pb-2 pb-5'>{book.description}</p>
           </div>
           <div className=' bg-gray-300 flex justify-between items-center rounded-2xl p-3'>
