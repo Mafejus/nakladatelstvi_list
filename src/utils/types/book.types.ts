@@ -10,7 +10,6 @@ export interface BookType {
   youtubeLink?: string;
   price: number;
   genre: string;
-  tags?: Array<string>;
   link: string;
   buyLink?: string;
   description: string;

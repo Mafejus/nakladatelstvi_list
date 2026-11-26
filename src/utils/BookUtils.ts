@@ -77,7 +77,6 @@ export const BookData: Array<BookType> = [
     gallery: ['/suplikovy-pohadky-cover.jpg', '/suplikovy-pohadky-ilustrace.jpg'],
     price: 178,
     genre: 'Pohádka',
-    tags: ['Rodokapsy', 'Uspávanka', 'kapsičková pohádka'],
     link: '/knihy/suplikovy-pohadky',
     // TODO: doplnit finální URL videa na kanálu Rozhovory Heleny Dostálové
     youtubeLabel: 'Rozhovory Heleny Dostálové',

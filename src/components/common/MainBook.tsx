@@ -97,17 +97,6 @@ export default function MainBook({ book }: { book: BookType }) {
                 </>
               )}
             </div>
-            {book.tags && book.tags.length > 0 && (
-              <div className='flex flex-wrap gap-2 pt-4'>
-                {book.tags.map((tag) => (
-                  <span
-                    key={tag}
-                    className='bg-cyan-light text-sm rounded-3xl px-3 py-1 font-medium'>
-                    {tag}
-                  </span>
-                ))}
-              </div>
-            )}
             <p className='font-medium sm:text-lg text-sm pt-5'>{book.description}</p>
             <Link className='flex items-start pt-5' href={'#more-info'}>
               <p className='font-semibold text-base pr-2 text-cyan hover:text-lg duration-300 '>
